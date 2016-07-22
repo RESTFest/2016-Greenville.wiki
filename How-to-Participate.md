@@ -6,7 +6,7 @@ This serves as a simple step-by-step guide on how to get involved in this year's
 
 1. Register as an attendee here: https://2016.restfest.org/us/
 
-2. Create a people page in the [wiki](https://github.com/RESTFest/2016-Greenville) for yourself: 
+2. Create a people page in the [wiki](https://github.com/RESTFest/2016-Greenville/wiki) for yourself: 
 
    Start by creating a new page on the wiki [here](https://github.com/RESTFest/2016-Greenville/wiki/_new), with your name as the title. Then introduce yourself briefly and propose your ideas for talks you're interested in giving. "How To..." talks are encouraged as well as "How Do I?" talks. 
 
