@@ -14,4 +14,7 @@ TBD
 
 ## Lodging
 
-TBD
+There are a number of hotels in the Greenville, SC area. You can use this map link to start looking:
+
+http://g.mamund.com/restfest-greenville-hotels
+
