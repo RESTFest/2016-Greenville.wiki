@@ -1,5 +1,7 @@
 ## How to Get to RESTFest Greenville
 
+When are you showing up? Add your travel details here so others can find you: [[My Travel Plans|Travelers]]
+
 *Venue address:*
 
 TBD
