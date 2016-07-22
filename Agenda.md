@@ -12,23 +12,23 @@
  * 1:30 - 4:00 : Hack Session
  * 4:00 - 5:00 : Stand-Ups, Demos
  * 5:00 - 5:30 : Daily WrapUp
- * 5:30 - 7:00 : Open time
+ * 5:30 - 7:00 : **Open time**
  * 7:00 - 9:00 : Evening Social Event (TBD)
 
 ### Friday, [[StackDay|StackDay]] & Keynote
 
  * 8:30 - 9:00 : Welcome, Breakfast
- * 9:00 - 10:30 : StackDay Presentations
+ * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
  * 10:30 - 10:45 : **Break**
- * 10:45 - 12:30 : StackDay Presentations
+ * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
  * 12:30 - 1:30 : **Lunch**
- * 1:30 - 3:00 : StackDay Presentations
- * 3:00 - 3:30 : **Break**
- * 3:30 - 5:00 : StackDay Presentations
- * 5:00 - 5:30 - Daily WrapUp
- * 5:30 - 7:00 : Open time
- * 7:00 - 8:00 : RESTFest Keynote (TBD)
- * 8:00 - 9:30 : Evening Social Event (TBD)
+ * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
+ * 2:30 - 3:00 : **Break**
+ * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]]
+ * 4:30 - 5:00 - Daily WrapUp
+ * 5:00 - 7:00 : **Open time**
+ * 7:00 - 8:30 : RESTFest Keynote (TBD)
+ * 8:30 - 10:00 : [[Board Game Night|Board-Games]]
 
 ### Saturday, TalkDay ([[5in5|Five-in-Five]] & [[Feature Talks|Featured-Talk]])
 
@@ -42,5 +42,5 @@
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]]
  * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
- * 4:00 - 6:30 : RESTFest Celebration Social (TBD)
+ * 4:00 - 6:30 : **RESTFest Celebration Social** (TBD)
 
