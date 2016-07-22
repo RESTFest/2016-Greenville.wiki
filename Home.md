@@ -1,3 +1,18 @@
-# Welcome to [REST Fest US](https://2016.restfest.org/us/) (September 15-17, 2016)
+## Welcome to RESTFest US (September 15-17, 2016)
 
-...under construction... :construction_worker: 
+**Looking for details on travel (air/rail, hotels)? check out our [[Travel|travel]] page.**
+
+ * [Agenda](Agenda)
+ * [People](speakers)
+ * [Panel Discussions](Panels)
+ * [Code of Conduct](Code-of-Conduct)
+ * [About Open Conferences](About)
+
+### Join Us!
+Once you have a ticket, add a page [[here|speakers]] with some ideas for your talk. We'll look that this a few weeks before the conference and pick out a few as our feature talks. If you want to submit specific talks as a feature talks vs lightning talks, indicate that on your page!
+
+Check out our website <https://2016.restfest.org/us/>
+
+Join the [Mailing List](https://groups.google.com/forum/#!forum/rest-fest)
+
+**[[How To Participate|How-To-Participate]]**
