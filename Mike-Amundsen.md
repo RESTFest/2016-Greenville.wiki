@@ -1,1 +1,26 @@
 ## Mike Amundsen
+
+![alt text](http://amundsen.com/images/mca-photos/mca-icon-d.jpg "Mike Amundsen")
+
+Mike Amundsen is Director of API Architecture for CA Technologies, and part of CA's [APIAcademy](http://apiacademy.co). He is responsible for working with companies to provide insight into how best to capitalize on the myriad opportunities APIs present to both consumers and the enterprise.
+
+ * http://twitter.com/mamund
+ * http://amundsen.com
+ * http://github.com/mamund
+ * http://linkedin.com/in/mamund
+
+### Proposed Talks
+
+#### The OAA Challenge
+ * **Type:** [[5in5|Five-In-Five]]
+ * **Level:** Intermediate
+ * **Description:** When building hypermedia clients -- clients that have some level of autonomy when operating on responses -- you need to deal with three key challenges. They are OBJECTS, ADDRESSES, and ACTIONS. Whether you are building hypermedia clients for human UIs (ala HTML browsers) or hypermedia clients for middleware components (ala bots and agents) you need to face all three of these elements. Most of us do this in static local code. But there are ways to do this through the messages passed between client and server, too. We'll see how that works.
+ * **Background:** _NA_
+ * **Slides:** _TBA_
+
+#### Web API Design Maturity Model (WADM)
+ * **Type**: [[Feature Talk||Featured-Talk]]
+ * **Level**: Intermediate
+ * **Description**: Just as the Richardson Maturity Model (RMM) helps us learn about the different levels of API implementation patterns, we can learn valuable lessons from a Web API Design Maturity Model (WADM). This talk outlines four WADM levels, talks about the strengths and challenges of each design paradigm and how API designers and implementers can move from one level to the next when needed. Throughout the talk, examples of API designs at each WADM level are shown along with references to business cases and technical reasons for selecting each of them. If you're responsible for API Design and/or implementation, this talk can help you get a better handle on general design patterns and practices. 
+ * **Background**: _NA_
+ * **Slides**: _TBA_
