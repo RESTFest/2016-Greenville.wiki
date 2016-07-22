@@ -3,7 +3,7 @@
 **Looking for details on travel (air/rail, hotels)? check out our [[Travel|travel]] page.**
 
  * [Agenda](Agenda)
- * [People](speakers)
+ * [People](people)
  * [Panel Discussions](Panels)
  * [Code of Conduct](Code-of-Conduct)
  * [About Open Conferences](About)
