@@ -1,6 +1,6 @@
 ## Erik Wilde
 
-![alt text](http://dret.net/netdret/aquadret.jpg "Erik Wilde")
+![alt text](http://dret.net/netdret/aquadret-small.jpg "Erik Wilde")
 
 Erik Wilde is Director of Technologies for CA Technologies, and part of CA's [API Academy](http://apiacademy.co). His main interest is in the design and management of API landscapes and the problems that companies are facing when they want to control their API architecture, but also want to make sure they allow it to evolve and do not stifle innovation.
 
