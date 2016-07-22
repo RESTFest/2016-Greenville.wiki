@@ -1,14 +1,18 @@
-# Thursday
+## Breakfasts and Daily Snacks
 
-Mini Danish & Muffins
-Assorted cut fruits
+## Thursday Breakfast
 
-# Friday
+TBD
 
-Selection of smoked salmon, sliced cheeses, Meats, Melon and bread
-Assorted cut fruits
+## Friday Breakfast
 
-# Saturday
+TBD 
 
-Mini croissants filled with a selection of egg mayo & ham, emmental & salami, smoked salmon & cream cheese, sliced egg & tomato
-Assorted cut fruits
+## Saturday Breakfast
+
+TBD
+
+## All Day Snacks
+
+TBD
+
