@@ -10,7 +10,7 @@
  * [[About Open Conferences|About]]
 
 ### Join Us!
-Once you have a ticket, add a page [[here|speakers]] with some ideas for your talk. We'll look that this a few weeks before the conference and pick out a few as our feature talks. If you want to submit specific talks as a feature talks vs lightning talks, indicate that on your page!
+Once you have a ticket, add a page [[here|people]] with some ideas for your talk. We'll look that this a few weeks before the conference and pick out a few as our feature talks. If you want to submit specific talks as a feature talks vs lightning talks, indicate that on your page!
 
 Check out our website <https://2016.restfest.org/us/>
 
