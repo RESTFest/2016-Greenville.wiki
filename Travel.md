@@ -6,6 +6,13 @@ When are you showing up? Add your travel details here so others can find you: [[
 
 TBD
 
+
+## Lodging
+
+There are a number of hotels in the Greenville, SC area. You can use this map link to start looking:
+
+http://g.mamund.com/restfest-greenville-hotels
+
 ## By Plane
 
 TBD
@@ -13,10 +20,4 @@ TBD
 ## By Car
 
 TBD
-
-## Lodging
-
-There are a number of hotels in the Greenville, SC area. You can use this map link to start looking:
-
-http://g.mamund.com/restfest-greenville-hotels
 
