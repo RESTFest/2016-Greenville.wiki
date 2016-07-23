@@ -15,7 +15,7 @@ http://g.mamund.com/restfest-greenville-hotels
 
 ## By Plane
 
-TBD
+You can fly into [Greenville-Spartanburg International Airport](http://gspairport.com/default.aspx) (GSP). The airport is about 20 minutes drive from downtown Greenville, SC. We usually have several people flying in and it is common for them to coordinate car pools/rides. Be sure to check the [[GSP Rides|GSP-Rides]] page if you're needing/offering a ride.
 
 ## By Car
 
