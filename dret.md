@@ -11,13 +11,6 @@ Erik Wilde is Director of Technologies for CA Technologies, and part of CA's [AP
 
 ### Proposed Talks
 
-#### Documenting APIs and Web Concepts
- * **Type**: [[Feature Talk|Featured-Talk]]
- * **Level:** Intermediate
- * **Description:** Most REST designs are rooted in Web Architecture by using certain foundations that are provided by the numerous standards that define the Web's surface. These [Web Concepts](http://webconcepts.info/) provide the uniform glue that make RESTful design so powerful. This talk presents the challenge of on the one hand documenting "an API", while on the other hand ideally it should seamlessly blend into the interlinked set of Web-accessible resources.
- * **Background:** _NA_
- * **Slides:** _TBA_
-
 #### Registries as Resources
  * **Type:** [[5in5|Five-In-Five]]
  * **Level**: Intermediate
