@@ -5,3 +5,4 @@ Add you travel plans so others can find you. You can use this page to co-ordinat
 |Name                          |Arriving  |Mode (Flight#)|Hotel               |Leaving   |
 |------------------------------|----------|--------------|--------------------|----------|
 |[Mike Amundsen](Mike-Amundsen)|2016-09-14|Rental Car    |Hampton Inn Downtown|2016-09-18|
+|[Arnaud Lauret](Arnaud-Lauret)|2016-09-14|Plane (GSP)   |Holiday Inn Express & Suites Greeenville Downtown|2016-09-18|
