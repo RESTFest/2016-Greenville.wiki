@@ -7,3 +7,4 @@
 5. [[Brian Sletten|Brian-Sletten]]
 6. [[Ronnie Mitra|Ronnie-Mitra]]
 7. [[Arnaud Lauret|Arnaud-Lauret]]
+8. [[Erlend Hamnaberg|hamnis]]
