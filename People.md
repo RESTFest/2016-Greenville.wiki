@@ -10,3 +10,4 @@
 8. [[Erlend Hamnaberg|hamnis]]
 9. [[Jonathan Wagner|xanthakita]]
 10. [[Ivan Goncharov|Ivan-Goncharov]]
+11. [[Roman Hotsiy|Roman-Hotsiy]]
