@@ -1,5 +1,7 @@
 ## Welcome to RESTFest US (September 15-17, 2016)
 
+**Location, Location, Location!** 101 N Main St. Greenville, SC 29601 - 3rd floor.
+
 **Looking for details on travel (air/rail, hotels)? check out our [[Travel|travel]] page.**
 
  * [[Agenda|Agenda]]
