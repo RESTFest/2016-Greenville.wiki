@@ -7,7 +7,7 @@ This year the HackDay is a wide open event. If you've got ideas on what kinds of
  * Organize a feature sprint
  * Spend time writing docs and/or demo code for an existing project
  * Finally start that new OSS project you've always wanted to create
- * [add your ideas year]
+ * [add your ideas here]
  * 
 
 ### HAL-FORMS Spec Cleanup and Sample Implementations.
