@@ -12,4 +12,4 @@ If you'd like to see a panel discussion, but don't really want to "take the bato
 
 If you'd like to see more topics on this list, just edit the wiki page.
 
- * "How do you version your API?" [MikeA](MikeAmundsen)
+ * "How do you version your API?" [MikeA](Mike-Amundsen)
