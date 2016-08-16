@@ -24,3 +24,10 @@ Mike Amundsen is Director of API Architecture for CA Technologies, and part of C
  * **Description**: Just as the Richardson Maturity Model (RMM) helps us learn about the different levels of API implementation patterns, we can learn valuable lessons from a Web API Design Maturity Model (WADM). This talk outlines four WADM levels, talks about the strengths and challenges of each design paradigm and how API designers and implementers can move from one level to the next when needed. Throughout the talk, examples of API designs at each WADM level are shown along with references to business cases and technical reasons for selecting each of them. If you're responsible for API Design and/or implementation, this talk can help you get a better handle on general design patterns and practices. 
  * **Background**: _NA_
  * **Slides**: _TBA_
+
+#### How Do You Version Your API? 
+ * **Type**: [[Panel Discussion|Panels]]
+ * **Level**: All
+ * **Description** : Everyone who supports an API has to deal with change and 'versioning' is the most common way to do it. So, as an *API provider*, how do you pull this off? What works? What stinks? And what can be done to improve things? And, as an *API Consumer*, what is it that providers do not understand? what do API consumers really want in a versioning strategy? Let's all talk about it openly, honestly, and with the aim of making supporting API changes easier, safer, and cheaper.
+ * **Background**: _NA_
+ * **Slides**: None 
