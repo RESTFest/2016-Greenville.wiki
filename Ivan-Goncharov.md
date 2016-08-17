@@ -21,7 +21,7 @@ As a bonus, I'd like to discuss the alternative format I'm currently working on.
  * **Level**: Intermediate
  * **Description**: When it comes to SymanticWeb we see the forest for the trees by only associating it 
 with academia-developed standards like RDF, OWL, etc. But today more and more companies are using API specifications(OpenAPI/Swagger, RAML, API Blueprint, ...) as they provide benefits on their own: API consoles, generating Docs & SDKs, testing. Can we use these API specification to build SymanticWeb?
-As the first step, I working on [APIs.guru](https://APIs.guru) directory of [OpenAPI]() spec and I want to
+As the first step, I working on [APIs.guru](https://APIs.guru) directory of [OpenAPI](https://openapis.org/) spec and I want to
 share my vision how we can use it to build [The Next Web](https://www.ted.com/talks/tim_berners_lee_on_the_next_web?language=en).
  * **Background**: _NA_
  * **Slides**: _TBA_
