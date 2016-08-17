@@ -7,7 +7,7 @@ Working on a bunch of open-source projects around [OpenAPI/Swagger](openapis.org
 
 ### Proposed Talks
 
-#### [generator-openapi-repo](https://github.com/Rebilly/generator-openapi-repo): API portal on GitHub in less than 10 minutes
+#### [ReDoc](https://github.com/Rebilly/ReDoc) + [generator-openapi-repo](https://github.com/Rebilly/generator-openapi-repo): API portal on GitHub in less than 10 minutes
  * **Type:** [[StackDay|StackDay]]
  * **Level:** Beginner
  * **Description:** There are a few advantages in hosting your API specification + docs on GitHub: 
