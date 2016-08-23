@@ -9,7 +9,7 @@ Check other projects on my [GitHub profile](https://github.com/IvanGoncharov).
 ### Proposed Talks
 
 #### JSON Schema WAT
- * **Type**: [[Feature Talk|Featured-Talk]]
+ * **Type**: [[StackDay|StackDay]]
  * **Level**: Intermediate
  * **Description**: I work with JSON Schema almost every day, so I've already accepted all its strange quirks. But quite often (GitHub, forums, clients) I see the same mistakes and misunderstanding. I'd like to show all these quirks in the form of funny [WAT](https://www.destroyallsoftware.com/talks/wat) talk.<br>
 As a bonus, I'd like to discuss the alternative format I'm currently working on.
