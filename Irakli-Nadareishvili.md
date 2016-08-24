@@ -4,6 +4,7 @@
 
 Irakli is CTO and co-founder of a New York health-tech startup ReferWell. At any given time Irakli can be found: building tech/product teams, designing APIs or hacking code on Github. Prior to ReferWell Irakli held leadership roles at API Academy of CA Technologies, and NPR. Irakli is highly involved in the startup community and has spent over a decade in Washington, DC building innovative products for media companies, government and international organizations, while also being an active open-source contributor and advocate. You can connect to Irakli on Twitter at @inadarei.
 
+ * [Microservice Architecture - book](http://shop.oreilly.com/product/0636920050308.do) 
  * http://twitter.com/inadarei
  * http://freshblurbs.com
  * http://github.com/inadarei
