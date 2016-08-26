@@ -10,5 +10,5 @@ Also co-created this REST Fest thing.
 
 * [userinfo.me](http://userinfo.me/) - think entity information negotiation for HTTP (srsly)
 * [relify.com](http://relify.com/) - the LINK method returns!
-* [Web Annotation Protocol](http://w3.org/TR/annotation-protocol/) - maybe for the [[Hack Day]]?
+* [Web Annotation Protocol](http://w3.org/TR/annotation-protocol/) - maybe for the [[HackDay]]?
 * ...some other, more Mad Hatter-ish day dreams...
