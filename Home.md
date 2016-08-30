@@ -4,7 +4,7 @@
 
 **Looking for details on travel (air/rail, hotels)? check out our [[Travel|travel]] page.**
 
- * [[Agenda|Agenda]]
+ * [[Agenda|Agenda]] - see also [[HackDay]]
  * [[People|people]]
  * [[Panel Discussions|Panels]]
  * [[How to Participate|How-to-Participate]]
