@@ -2,7 +2,7 @@
 
 This year the HackDay is a wide open event. If you've got ideas on what kinds of projects you want to work on, add them to this page and invite people to join you. It is fine if you just want to use this year's HackDay as a way to catch up on some of your own OSS efforts, too. Feel free to add that, too.
 
-### Project Ideas
+### Project Ideas :bulb:
  * Triage bugs on an existing project/framework
  * Organize a feature sprint
  * Spend time writing docs and/or demo code for an existing project
@@ -10,8 +10,11 @@ This year the HackDay is a wide open event. If you've got ideas on what kinds of
  * [add your ideas here]
  * 
 
-### HAL-FORMS Spec Cleanup and Sample Implementations.
+#### HAL-FORMS Spec Cleanup and Sample Implementations.
 I'm looking for a couple people willing to help clean up the HAL-FORMS spec and build some samples. Maybe w/ HAL creator Mike Kelly there, we can make some serious traction? [[Mike Amundsen|Mike-Amundsen]]
 
-### Web Annotation Protocol Front-to-Back
+#### Web Annotation Protocol Front-to-Back
 The [Web Annotation Protocol](http://www.w3.org/TR/annotation-protocol/) is a Candidate Recommendation soon to reach "Technical Recommendation" at the W3C. It's a minimal, [Web Annotation](http://www.w3.org/TR/annotation-model/) moving system. It's minimal enough to have both server and clients built in a day (or less)! I'd love to have folks "stress test" the protocol by implementing it (from either end!). Whadyathink?! - [[Benjamin Young|bigbluehat]]
+
+#### REST Fest Videos Project API/apps
+The [REST Fest Videos Project](http://videos.restfest.org/) is currently a collection of several Vimeo channels. To find videos, you have to search *all* of Vimeo. Descriptions are generally basically informative (thanks videography people!), but the whole thing would be most amazing with a People, Topic, Video, Year, etc. API...dontcha think?! - [[Benjamin Young|bigbluehat]]
