@@ -18,3 +18,7 @@ The [Web Annotation Protocol](http://www.w3.org/TR/annotation-protocol/) is a Ca
 
 #### REST Fest Videos Project API/apps
 The [REST Fest Videos Project](http://videos.restfest.org/) is currently a collection of several Vimeo channels. To find videos, you have to search *all* of Vimeo. Descriptions are generally basically informative (thanks videography people!), but the whole thing would be most amazing with a People, Topic, Video, Year, etc. API...dontcha think?! - [[Benjamin Young|bigbluehat]]
+
+#### Chrome extension which detects API specs used on a page
+Most of API consoles and even some API documentation use some API definition format (OpenAPI, RAML, I/O docs, API Blueprint, etc.) under the hood. But in the absolute majority of the cases, no link to the API spec is provided on a page itself. The current solution is to open "Network tab" and manually inspect all suspicious files.
+If we have additional time we can add "Open with ..." menu with tools like: "swagger-editor", "swagger-codegen", "api-spec-converter", etc. - [[Ivan Goncharov|Ivan-Goncharov]]
