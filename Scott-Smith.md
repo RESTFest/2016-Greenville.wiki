@@ -9,3 +9,12 @@ This is Scott's first REST Fest.
 * https://twitter.com/scottsmith130
 * https://github.com/scottsmith130
 * https://linkedin.com/in/scottsmith130
+
+### Proposed Talks
+
+#### _TBA_
+ * **Type:** [[5in5|Five-In-Five]]
+ * **Level:** _TBA_
+ * **Description:** _TBA_
+ * **Background:** _TBA_
+ * **Slides:** _TBA_
