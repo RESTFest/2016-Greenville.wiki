@@ -37,7 +37,7 @@ Check out our sandbox: <a href="https://api-sandbox.foxycart.com">https://api-sa
   <tr>
     <th valign="top">Abstract</th>
     <td valign="top">
-I've been completely consumed lately by Steemit, a decentralized, uncensorable blockchain-based social media platform which rewards content creators and curators directly with cryptocurrency tokens of real value. Let's talk about how this technology could change the world for good.
+I've been completely consumed lately by Steemit, a decentralized, uncensorable blockchain-based social media platform which rewards content creators and curators directly with cryptocurrency tokens of real value. Let's talk about how this technology and the APIs for it could change the world for good.
     </td>
   </tr>
   <tr>
