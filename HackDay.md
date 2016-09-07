@@ -16,7 +16,7 @@ I'm looking for a couple people willing to help clean up the HAL-FORMS spec and 
 #### Web Annotation Protocol Front-to-Back - [discuss](https://github.com/RESTFest/2016-Greenville/issues/1)
 The [Web Annotation Protocol](http://www.w3.org/TR/annotation-protocol/) is a Candidate Recommendation soon to reach "Technical Recommendation" at the W3C. It's a minimal, [Web Annotation](http://www.w3.org/TR/annotation-model/) moving system. It's minimal enough to have both server and clients built in a day (or less)! I'd love to have folks "stress test" the protocol by implementing it (from either end!). Whadyathink?! - [[Benjamin Young|bigbluehat]]
 
-#### REST Fest Videos Project API/apps
+#### REST Fest Videos Project API/apps - [discuss](https://github.com/RESTFest/2016-Greenville/issues/2)
 The [REST Fest Videos Project](http://videos.restfest.org/) is currently a collection of several Vimeo channels. To find videos, you have to search *all* of Vimeo. Descriptions are generally basically informative (thanks videography people!), but the whole thing would be most amazing with a People, Topic, Video, Year, etc. API...dontcha think?! - [[Benjamin Young|bigbluehat]]
 
 #### Chrome extension which detects API specs used on a page
