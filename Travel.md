@@ -3,8 +3,9 @@
 When are you showing up? Add your travel details here so others can find you: [[My Travel Plans|Travelers]]
 
 *Venue address:*
-
-TBD
+**101 N Main St.
+3rd Floor
+Greenville, SC**
 
 
 ## Lodging
