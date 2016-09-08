@@ -13,3 +13,4 @@ If you'd like to see a panel discussion, but don't really want to "take the bato
 If you'd like to see more topics on this list, just edit the wiki page.
 
  * [["How do you version your API?"|Mike-Amundsen#how-do-you-version-your-api]] [MikeA](Mike-Amundsen)
+ * [["How to ensure consistency in API design"|Arnaud-Lauret#how-to-ensure-consistency-in-api-design]] [Arnaud Lauret](Arnaud-Lauret)
