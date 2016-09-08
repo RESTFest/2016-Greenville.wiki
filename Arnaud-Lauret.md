@@ -27,7 +27,7 @@ I really enjoyed my first REST Fest last year, so I'm back!
   **Title**: API Design check  
   **Description**: What about create a tool to check if an API specification conforms to design rules? URL formats, case, data types, naming conventions (plural names, verbes, singleton, ...). Jason Harmon started to build [one](https://github.com/jharmn/swagger-api-checkstyle) mainly based on regex, could the idea be expanded/rewrite to include more intelligence (mainly on naming conventions).  
 
-## Consistency in API design
+## How to ensure consistency in API design
 - **Type**: Panel  
-  **Title**: Consistency in API design  
+  **Title**: How to ensure consistency in API design  
   **Description**: Every one who has to design/create/implement even a single API struggle to ensure consistency. As an single or multiple, external or internal API provider, how do you ensure consistency in all your API? Guidelines, peer review, API guilds, governance ... let's talk about everything which can help us to propose consistent APIs. 
