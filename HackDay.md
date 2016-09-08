@@ -22,3 +22,9 @@ The [REST Fest Videos Project](http://videos.restfest.org/) is currently a colle
 #### Chrome extension which detects API specs used on a page
 Most of API consoles and even some API documentation use some API definition format (OpenAPI, RAML, I/O docs, API Blueprint, etc.) under the hood. But in the absolute majority of the cases, no link to the API spec is provided on a page itself. The current solution is to open "Network tab" and manually inspect all suspicious files.
 If we have additional time we can add "Open with ..." menu with tools like: "swagger-editor", "swagger-codegen", "api-spec-converter", etc. - [[Ivan Goncharov|Ivan-Goncharov]]
+
+#### API Diff
+When evolving an API, breaking change is a thing to always keep in mind. But what is a "change", what is a "breaking change"? The purpose of this hackday proposal is to work both on identifying possible changes and who/what they will affect (interface contract, generated code, documentation ...) and creating some tool(s) which will detect these changes (based on API description like OpenAPI). (This proposal can bring some topics ideas for Mike's panel How do you version your API? [Arnaud Lauret](Arnaud-Lauret)
+
+#### API Design check
+What about create a tool to check if an API specification conforms to design rules? URL formats, case, data types, naming conventions (plural names, verbes, singleton, ...). Jason Harmon started to build one mainly based on regex, could the idea be expanded/rewrite to include more intelligence (mainly on naming conventions). [Arnaud Lauret](Arnaud-Lauret)
