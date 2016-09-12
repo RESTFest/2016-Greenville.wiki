@@ -10,4 +10,4 @@ So far, we've to the following StackDay presentations lined up:
  * [[JSON Schema WAT|Ivan-Goncharov#json-schema-wat]] (~35 minutes) by [[Ivan Goncharov|Ivan-Goncharov]]
  * [add your StackDay presentation here]
 
-We're working to line up other StackDay presentations now. If you've got an idea for one, just add it to your [[People Page|speakers]] and place the link here.
+We're working to line up other StackDay presentations now. If you've got an idea for one, just add it to your [[People Page|People]] and place the link here.
