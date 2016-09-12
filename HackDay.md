@@ -28,3 +28,6 @@ When evolving an API, breaking change is a thing to always keep in mind. But wha
 
 #### API Design check
 What about create a tool to check if an API specification conforms to design rules? URL formats, case, data types, naming conventions (plural names, verbes, singleton, ...). Jason Harmon started to build one mainly based on regex, could the idea be expanded/rewrite to include more intelligence (mainly on naming conventions). [Arnaud Lauret](Arnaud-Lauret)
+
+#### Restlet Framework NG
+10 years have passed since the launch of Restlet Framework v1, the first RESTful API framework created, and thanks to our efforts and our open source community, we have gathered a lot of experience along the way. In parallel, the continuous innovation, competition and maturation in the web API space in general and in the Java space as well has created an opportunity to radically innovate again. My goal is to have a prototype of the v3 of the framework working, fully based on Netty and Reactive Streams. [Jerome Louvel](jlouvel)
