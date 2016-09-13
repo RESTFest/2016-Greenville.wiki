@@ -1,7 +1,7 @@
 ## Aaron Hedges
 
 
-Aaron Hedges works for Vimeo. Currently he is the API Product manager, and formerly he was the Lead API Engineer.
+Aaron Hedges works for Vimeo. He used to be the Lead API Engineer before transitioning into Product Management.
 
  * http://twitter.com/dashron
  * http://dashron.com
