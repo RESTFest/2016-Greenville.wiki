@@ -6,7 +6,7 @@ Aaron Hedges works for Vimeo. Currently he is the API Product manager, and forme
  * http://twitter.com/dashron
  * http://dashron.com
  * http://github.com/dashron
- * https://www.linkedin.com/in/aaronhedges
+ * https://linkedin.com/in/aaronhedges
 
 ### Proposed Talks
 
