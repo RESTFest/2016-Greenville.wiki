@@ -21,7 +21,7 @@
 19. [[Tim Dietrich|Tim-Dietrich]]
 20. [[Chris Busse|Chris-Busse]]
 21. [[Todd Brackley|Todd-Brackley]]
-22. [[Jerome Louvel|jlouvel]]
+22. [[Jerome Louvel|Jerome-Louvel]]
 23. [[Luke Stokes|lukestokes]]
 24. [[Paul Kuykendall|pkuyken]]
 25. [[Aaron Hedges|dashron]]
