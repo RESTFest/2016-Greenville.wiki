@@ -7,3 +7,6 @@ I look forward to this conference as I hope to meet many like-minded developers.
 I would like to briefly discuss the need for all developers to avoid the age-old problem of reinvention. There is nothing quite so frustrating, or costly as reinventing "the wheel" 
 
 Let's have a conversation about times when reinvention is necessary and even preferred vs when tried and true is the way to go!
+
+
+notes to speak from: https://docs.google.com/document/d/1KjqU5oOPd1ugQhu7Fv4cxN1RAdl2UWmxFCtaIqULl2k/edit?usp=sharing
