@@ -5,5 +5,6 @@ Emily Wivell is awesome and believes in the power of connection the tech communi
 
 
 * https://github.com/emjwivell
+* http://emilywivell.com/
 * https://www.linkedin.com/in/emily-wivell-8311b753
 * https://twitter.com/emjwivell
