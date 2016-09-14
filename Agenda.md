@@ -15,7 +15,7 @@
  * 5:30 - 7:00 : **Open time**
  * 7:00 - 9:00 : Evening Social Event (TBD)
 
-### Friday, [[StackDay|StackDay]] & Keynote
+### Friday, [[StackDay|StackDay]] & [[Keynote|Keynote]]
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
