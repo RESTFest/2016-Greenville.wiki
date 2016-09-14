@@ -5,7 +5,7 @@ StackDay is a chance for everyone to show off their favorite tools, libraries, t
 
 So far, we've to the following StackDay presentations lined up:
 
- * [[Hypermedia Client Tutorial|Hypermedia-Client]] (90 minutes) by [[Mike Amundsen|Mike-Amundsen]]. 
+ * [[Hypermedia Client Demo|Hypermedia-Client]] (30 minutes) by [[Mike Amundsen|Mike-Amundsen]]. 
  * [[generator-openapi-repo: API portal on GitHub in less than 10 minutes|Roman-Hotsiy#redoc--generator-openapi-repo-api-portal-on-github-in-less-than-10-minutes]] (~45 minutes) by [[Roman Hotsiy|Roman-Hotsiy]]
  * [[JSON Schema WAT|Ivan-Goncharov#json-schema-wat]] (~35 minutes) by [[Ivan Goncharov|Ivan-Goncharov]]
  * [[Provisioning vs in-place editing on hypermedia client|Todd-Brackley#provisioning-vs-in-place-editing-on-a-hypermedia-client]] (~45 minutes) by [[Todd Brackley|Todd-Brackley]]
