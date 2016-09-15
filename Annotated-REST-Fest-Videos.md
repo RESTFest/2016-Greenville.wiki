@@ -40,3 +40,4 @@ The Files named IDENTIFIER_meta.xml  IDENTIFIER needs to be a unique name i.e. R
 
 
 Temporary Demo Page: http://cbb9876c.ngrok.io/
+Code for demo page: https://gist.github.com/aslagle/007a411a21bf8fe71f5966fc1cc9332c
