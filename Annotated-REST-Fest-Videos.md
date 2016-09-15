@@ -19,3 +19,8 @@ keywords: [optional comma-separated keywords]
 Repo for exporting vimeo videos:
 
 https://github.com/hamnis/restfest-vimeo-export
+
+Repo for video metadata (manually) extracted from wiki pages:
+
+https://github.com/arno-di-loreto/restfest-videos-data
+
