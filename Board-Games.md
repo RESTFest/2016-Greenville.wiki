@@ -6,4 +6,5 @@ If you'll be bringing a game, list it hear to help others plan/prepare
 
  * Ticket to Ride
  * The Settlers of Catan
-
+ * Before I Kill You Mr. Bond
+ * Nuclear War
