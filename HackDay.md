@@ -10,8 +10,14 @@ This year the HackDay is a wide open event. If you've got ideas on what kinds of
  * [add your ideas here]
  * 
 
-#### HAL-FORMS Spec Cleanup and Sample Implementations.
-I'm looking for a couple people willing to help clean up the HAL-FORMS spec and build some samples. Maybe w/ HAL creator Mike Kelly there, we can make some serious traction? [[Mike Amundsen|Mike-Amundsen]]
+#### HAL-FORMS Spec client Implementation Hack-up.
+I'll have a Web API server up and running emitting HAL responses that *also* have HAL-FORMS references. I'm looking for people interested in working on sample implementations of the HAL-FORMS spec (e.g. a HAL-client app that supports HAL-FORMS, a HAL-FORMs plug-in for other frameworks, etc.) and help w/ any subsequent HAL-FORMS spec clean-up/improvements that surface while building the samples. [[Mike Amundsen|Mike-Amundsen]]
+
+ * [HAL-FORMS Spec](http://rwcbook.github.io/hal-forms/)
+ * [HAL-FORMS Spec Repo](https://github.com/mamund/hal-forms)
+ * [HAL Service that Emits HAL-FORMS](http://rwcbook08.herokuapp.com/task/)
+ * [HAL Client that supports HAL-FORMS](http://rwcbook08.herokuapp.com/files/hal-client.html)
+ * [HAL-FORMS Service and Sample Client Repo](https://github.com/RWCBook/hal-client-forms)
 
 #### Web Annotation Protocol Front-to-Back - [discuss](https://github.com/RESTFest/2016-Greenville/issues/1)
 The [Web Annotation Protocol](http://www.w3.org/TR/annotation-protocol/) is a Candidate Recommendation soon to reach "Technical Recommendation" at the W3C. It's a minimal, [Web Annotation](http://www.w3.org/TR/annotation-model/) moving system. It's minimal enough to have both server and clients built in a day (or less)! I'd love to have folks "stress test" the protocol by implementing it (from either end!). Whadyathink?! - [[Benjamin Young|bigbluehat]]
