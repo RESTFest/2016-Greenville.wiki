@@ -18,6 +18,7 @@ I'll have a Web API server up and running emitting HAL responses that *also* hav
  * [HAL Service that Emits HAL-FORMS](http://rwcbook08.herokuapp.com/task/)
  * [HAL Client that supports HAL-FORMS](http://rwcbook08.herokuapp.com/files/hal-client.html)
  * [HAL-FORMS Service and Sample Client Repo](https://github.com/RWCBook/hal-client-forms)
+ * [Suggest/Options Writeup](http://rwcbook.github.io/wstl-spec/#_suggest_arrays) <-- buried in another draft
 
 #### Web Annotation Protocol Front-to-Back - [discuss](https://github.com/RESTFest/2016-Greenville/issues/1)
 The [Web Annotation Protocol](http://www.w3.org/TR/annotation-protocol/) is a Candidate Recommendation soon to reach "Technical Recommendation" at the W3C. It's a minimal, [Web Annotation](http://www.w3.org/TR/annotation-model/) moving system. It's minimal enough to have both server and clients built in a day (or less)! I'd love to have folks "stress test" the protocol by implementing it (from either end!). Whadyathink?! - [[Benjamin Young|bigbluehat]]
