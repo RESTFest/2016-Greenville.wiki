@@ -22,7 +22,7 @@
 20. [[Chris Busse|Chris-Busse]]
 21. [[Todd Brackley|Todd-Brackley]]
 22. [[Jerome Louvel|Jerome-Louvel]]
-23. [[Luke Stokes|lukestokes]]
+23. [[Luke Stokes|Luke-Stokes]]
 24. [[Paul Kuykendall|pkuyken]]
 25. [[Aaron Hedges|dashron]]
 26. [[Tomasz Pluskiewicz|tpluscode]]
