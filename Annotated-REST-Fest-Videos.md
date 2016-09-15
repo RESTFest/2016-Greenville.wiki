@@ -24,3 +24,12 @@ Repo for video metadata (manually) extracted from wiki pages:
 
 https://github.com/arno-di-loreto/restfest-videos-data
 
+
+The Files named IDENTIFIER_meta.xml  IDENTIFIER needs to be a unique name i.e. RESTFest20XX_1_meta.xml
+<metadata>
+  <collection>opensource_movies</collection>
+  <mediatype>movies</mediatype>
+  <title>My Home Movie</title>
+  <runtime>2:30</runtime>
+  <director>Joe Producer</director>
+</metadata> 
