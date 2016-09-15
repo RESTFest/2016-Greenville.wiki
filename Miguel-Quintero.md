@@ -1,4 +1,3 @@
-# Miguel Quintero
 
 Sr. Software Engineer @ Hewlett-Packard Enterprise
 
