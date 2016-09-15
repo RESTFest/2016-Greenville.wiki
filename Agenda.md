@@ -11,9 +11,7 @@
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 4:00 : Hack Session
  * 4:00 - 5:00 : Stand-Ups, Demos
- * 5:00 - 5:30 : Daily WrapUp
- * 5:30 - 7:00 : **Open time**
- * 7:00 - 9:00 : Evening Social Event (TBD)
+ * 5:00 - 10:00 : [[GET /Greenville Crawl | Get-Greenville]]
 
 ### Friday, [[StackDay|StackDay]] & [[Keynote|Keynote]]
 
