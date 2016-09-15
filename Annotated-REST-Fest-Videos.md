@@ -14,3 +14,8 @@ speaker: [speaker's name]
 year: [year]
 keywords: [optional comma-separated keywords]
 ```
+
+
+Repo for exporting vimeo videos:
+
+https://github.com/hamnis/restfest-vimeo-export
