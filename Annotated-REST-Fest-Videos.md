@@ -5,4 +5,12 @@
  - [Very basic Python-based Web Annotation Protocol server](https://github.com/bigbluehat/web-annotation-protocol-server)
  - [Popcorn.js](http://popcornjs.org/) video annotator/player/thing
  - [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/)
- - [[Contributed Metadata|RESTFestVideoMetadata]]
+
+Contribute metadata by leaving a Vimeo comment with the following format:
+
+```
+title: [title]
+speaker: [speaker's name]
+year: [year]
+keywords: [optional comma-separated keywords]
+```
