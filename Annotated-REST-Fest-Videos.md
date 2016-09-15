@@ -25,6 +25,9 @@ Repo for video metadata (manually) extracted from wiki pages:
 
 https://github.com/arno-di-loreto/restfest-videos-data
 
+Repo for merging vimeo data and wiki data (generated json file in ./target):
+
+https://github.com/arno-di-loreto/restfest-videos-data-postprocessor
 
 The Files named IDENTIFIER_meta.xml  IDENTIFIER needs to be a unique name i.e. RESTFest20XX_1_meta.xml
 <metadata>
