@@ -4,6 +4,7 @@
 
  - [Very basic Python-based Web Annotation Protocol server](https://github.com/bigbluehat/web-annotation-protocol-server)
  - [Popcorn.js](http://popcornjs.org/) video annotator/player/thing
+ - [Vimeo Player API](https://github.com/vimeo/player.js)
  - [Web Annotation Data Model](https://www.w3.org/TR/annotation-model/)
 
 Contribute metadata by leaving a Vimeo comment with the following format:
@@ -33,3 +34,6 @@ The Files named IDENTIFIER_meta.xml  IDENTIFIER needs to be a unique name i.e. R
   <runtime>2:30</runtime>
   <director>Joe Producer</director>
 </metadata> 
+
+
+Temporary Demo Page: http://cbb9876c.ngrok.io/
