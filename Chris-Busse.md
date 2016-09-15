@@ -13,5 +13,7 @@ A native of Richmond, VA, he'll be taking a road trip via Charlotte, NC with one
 
    During this workshop I will show how to setup these tools to intercept 3rd-party App traffic from my iOS device and display the API calls for inspection and analysis.
 
+  I would also like to foster a discussion about the "cultural" considerations of the reverse engineering activites that have happened around apps like Instagram, Snapchat, Pokemon GO, and others.
+
  * **Background:** _NA_
  * **Slides:** _Live Demo_
