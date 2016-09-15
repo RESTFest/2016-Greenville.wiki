@@ -8,4 +8,4 @@ Rails developer interested in writing APIs with Rails.
 
 ### Proposed Talks
 
-* [Nagara][https://github.com/oestrich/nagare] - A gem for serializing JSON in Rails
+* [Nagare](https://github.com/oestrich/nagare) - A gem for serializing JSON in Rails
