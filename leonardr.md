@@ -5,4 +5,4 @@ Leonard Richardson is a software architect at the New York Public Library, worki
 He is the author with [[Mike Amundsen|Mike-Amundsen]] of 2013's _RESTful Web APIs_. He also wrote 2007's _RESTful Web Services_ with Sam Ruby, a book now [available under a Creative Commons license](https://www.crummy.com/writing/RESTful-Web-Services/).
 
 * https://www.crummy.com/
-* https://twitter.com/leonardr
+* [@leonardr](https://twitter.com/leonardr)
