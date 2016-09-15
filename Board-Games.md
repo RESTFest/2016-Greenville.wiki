@@ -8,3 +8,7 @@ If you'll be bringing a game, list it hear to help others plan/prepare
  * The Settlers of Catan
  * Before I Kill You Mr. Bond
  * Nuclear War
+ * Stinker
+ * Cosmic Encounter
+ * Hanabi
+ * Bohnanza
