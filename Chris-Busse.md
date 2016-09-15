@@ -3,3 +3,15 @@ Chris is CTO of [APIvista](http://apivista.com), a professional services firm fo
 A native of Richmond, VA, he'll be taking a road trip via Charlotte, NC with one of his business partners to arrive at their first REST Fest.
 
 * See also [chrisbusse.com](http://chrisbusse.com) for links to all his social networks & other online things.
+
+### Proposed Talks
+
+#### Using [mitmproxy](https://mitmproxy.org/) / [burp](https://portswigger.net/burp/) for reverse engineering undocumented APIs
+ * **Type:** [[StackDay|StackDay]]
+ * **Level:** Intermediate
+ * **Description:** [mitmproxy](https://mitmproxy.org/)/mitmdump and [burp](https://portswigger.net/burp/) are both easy to use tools to reverse engineer undocumented APIs.
+
+   During this workshop I will show how to setup these tools to intercept 3rd-party App traffic from my iOS device and display the API calls for inspection and analysis.
+
+ * **Background:** _NA_
+ * **Slides:** _Live Demo_
