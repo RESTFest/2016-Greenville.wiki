@@ -13,14 +13,14 @@ Irakli is CTO and co-founder of a New York health-tech startup ReferWell. At any
 ### Proposed Talks
 
 #### Getting Started with Node and Docker
- * **Type:** [[5in5|Five-In-Five]]
+ * **Type:** [[StackDay|Stack-Day-Talk]]
  * **Level:** Intermediate
  * **Description:** Show-and-tell of setting up a Node.js API using Docker.
  * **Background:** _NA_
  * **Slides:** _TBA_
 
 #### Cultural Elements of Microservices: Service Ownership
- * **Type**: [[Feature Talk|Featured-Talk]]
+ * **Type**: [[5in5|Five-In-Five]]
  * **Level**: Intermediate
  * **Description**: Microservices is not just an architectural style, it is in many ways a way of building software that encompasses and requires certain team culture, certain ways of approaching team work. In certain ways these approaches are significantly different from what we may have been used while building systems using N-tier Monolith. 
  * **Background**: _NA_
