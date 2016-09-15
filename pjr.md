@@ -1,8 +1,8 @@
 ## Peter Rodgers
 
-Peter Rodgers is the architect of [NetKernel](http://www.1060research.com/netkernel/) and the originator of Resource Oriented Computing (ROC).
+I am the architect of [NetKernel](http://www.1060research.com/netkernel/) and the originator of Resource Oriented Computing (ROC).
 
-Peter started his research into ROC at Hewlett Packard Labs in the late 90's. When trying to build very large scale software solutions, he discovered that with traditional software he could afford to "build-one" but the long-tail cost of software dwarves the headline costs. He started thinking seriously about the Web as an abstraction for general software with the aim that the economics of the Web could be introduced to any software solution.
+I started my research into ROC at Hewlett Packard Labs in the late 90's. When trying to build very large scale software solutions, I discovered that with traditional software I could afford to "build-one" but the long-tail cost of software dwarves the headline costs. Before REST was a thing I started thinking seriously about the Web as an abstraction for general software with the aim that the economics of the Web could be introduced to any software solution.
 
 ## Possible Topics for Talks
 
