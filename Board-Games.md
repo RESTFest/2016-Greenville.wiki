@@ -12,3 +12,4 @@ If you'll be bringing a game, list it hear to help others plan/prepare
  * Cosmic Encounter
  * Hanabi
  * Bohnanza
+ * Epic Spell Wars
