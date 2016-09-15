@@ -43,3 +43,6 @@ What about create a tool to check if an API specification conforms to design rul
 
 #### Extending JSON-LD Support in NetKernel
 [JSON-LD](http://json-ld.org) is a data serialization format intended to help connect the worlds of web development and linked data. People who want to think about interlinked graphs of information can. People who want to just shove stuff in Angular can. There are quite a few capabilities to JSON-LD, however, that allow for automatic conversion of information from one form to another, using one set of terms to another. I want to take the rare opportunity of having the time to work on something like this to extend the JSON-LD capabilities available in the [NetKernel](http://netkernel.org) resource-oriented environment.
+
+#### The RESTful blockchain
+The blockchain is conceptually interesting, but difficult to penetrate technically. We should be able to combine a semantically straightforward REST/HTTP interface with some application that utilizes the blockchain to create a programmatic marketplace. 
