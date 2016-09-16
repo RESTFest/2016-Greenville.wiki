@@ -17,6 +17,7 @@ I really enjoyed my first REST Fest last year, so I'm back!
 - **Type**: 5 in 5  
   **Title**: Status Trek  
   **Description**: Let's roam the HTTP status galaxy beyond 200, 400 and 404 at warp 8  
+  **Slides**: https://speakerdeck.com/arnaudlauret/status-trek
 
 ## API Diff
 - **Type**: Hack Day  
