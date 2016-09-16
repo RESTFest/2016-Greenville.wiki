@@ -1,6 +1,6 @@
 ## RESTFest 2016 Keynoter is Erik Wilde
 
-### Dissecting the Web
+### Deconstructing the Web
 One of REST's constraints is that of a uniform interface. Web technologies as they exist today also highlight the fact that the uniform interface from 20 years ago is not quite as uniform anymore. This talk presents an overview of the various axes of the uniform interface and will introduce a resource intended to provide an overview of the constantly evolving set of Web concepts.
 
 ### Erik Wilde
