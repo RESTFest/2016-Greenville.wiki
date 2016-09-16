@@ -21,6 +21,8 @@
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
+   * [feature talk #1]
+   * [feature talk #2]
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]]
  * 3:00 - 3:05 : Ronnie Mitra - Beyond Microservices
