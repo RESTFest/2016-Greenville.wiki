@@ -23,15 +23,15 @@
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
    * [[Chris Busse|Chris-Busse]]
    * [[Roman Hotsiy|Roman-Hotsiy]]
-   * [[Peter Rodgers|pjr]] - Representation Choice (Your JSON APIs Suck)
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
+   * [[Peter Rodgers|pjr]] - Representation Choice (Your JSON APIs Suck)
    * [[Brian Sletten|Brian-Sletten]] - It's the Data Model, Friend
-   * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
+   * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
    * [[Tim Dietrich|Tim-Dietrich]] - API Assistant
-* [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
+   * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
    * [[Jonathan Wagner]] - Reinventing the Wheel... or not.
    * [[Luke Stokes|Luke-Stokes]] - Steemit: The Killer App For Blockchain Mass Adoption
    * [[Dave Goldberg]] - Whence Hypermedia? 
