@@ -39,6 +39,7 @@
    * [[Paul Kuykendall|Paul-Kuykendall]] - Why Hydra?
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**
+                 [[Dinner Suggestions|Dinner-Suggestions]]
  * 7:00 - 8:30 : RESTFest Keynote ([["Deconstructing the Web"|keynote]] w/ [[Erik Wilde|dret]])
  * 8:30 - 10:00 : [[Board Game Night|Board-Games]]
 
