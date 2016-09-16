@@ -4,6 +4,7 @@ Greenville is known as a food destination in the Southeast, so there are loads o
 * Trappe Door: Belgian (green)
 * Barley Taphouse (purple)
 * Lemongrass Thai (blue)
+* Handi Indian Cuisine (orange)
 
 
 Map:  
