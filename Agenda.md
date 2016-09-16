@@ -54,6 +54,7 @@
    * [[Scott Smith]] - Title TBD
    * [[Arnaud Lauret]] - (Five in Five) [HTTP Status Trek](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#status-trek)
    * [[Randall Randall|randallsquared]] - Terminating your API Early and Often
+   * [[Erlend Hamnaberg|hamnis]] - 5in5 TBD
    * (your name here -- about 10 talks)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]]
