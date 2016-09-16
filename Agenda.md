@@ -35,7 +35,6 @@
    * [[Jonathan Wagner]] - Reinventing the Wheel... or not.
    * [[Luke Stokes|Luke-Stokes]] - Steemit: The Killer App For Blockchain Mass Adoption
    * [[Dave Goldberg]] - Whence Hypermedia? 
-   * [[Senad Ibraimoski]] - Genomic Datasets and API's - Lets think about it? 
    * [[Eric Oestrich]] - Nagare gem, serialization
    * (your name here - about 8 names)
  * 4:30 - 5:00 - Daily WrapUp
