@@ -32,6 +32,7 @@
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]]
    * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
    * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
+   * [[Jonathan Wagner]] - Reinventing the Wheel... or not.
    * (your name here - about 8 names)
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**
