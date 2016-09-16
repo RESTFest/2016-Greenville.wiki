@@ -8,6 +8,10 @@ I started my research into ROC at Hewlett Packard Labs in the late 90's. When tr
 
 Slides for talk: [download](http://resources.1060research.com/docs/2016/9/RESTFest2016-PeterRodgers-ResourceRepresntations.pdf)
 
+### Contact
+* email:  pjr@1060research.com
+* twitter: @pjr1060, @netkernel
+
 ## Possible Topics for Talks
 
 ### Resource Oriented Microservices
