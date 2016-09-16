@@ -5,11 +5,11 @@ StackDay is a chance for everyone to show off their favorite tools, libraries, t
 
 So far, we've to the following StackDay presentations lined up:
 
- * [[Hypermedia Client Demo|Hypermedia-Client]] (30 minutes) by [[Mike Amundsen|Mike-Amundsen]]. 
- * [[generator-openapi-repo: API portal on GitHub in less than 10 minutes|Roman-Hotsiy#redoc--generator-openapi-repo-api-portal-on-github-in-less-than-10-minutes]] (~45 minutes) by [[Roman Hotsiy|Roman-Hotsiy]]
- * [[JSON Schema WAT|Ivan-Goncharov#json-schema-wat]] (~35 minutes) by [[Ivan Goncharov|Ivan-Goncharov]]
  * [[Provisioning vs in-place editing on hypermedia client|Todd-Brackley#provisioning-vs-in-place-editing-on-a-hypermedia-client]] (~45 minutes) by [[Todd Brackley|Todd-Brackley]]
+ * [[JSON Schema WAT|Ivan-Goncharov#json-schema-wat]] (~35 minutes) by [[Ivan Goncharov|Ivan-Goncharov]]
  * [[Using mitmproxy / burp for reverse engineering undocumented APIs|Chris-Busse#using-mitmproxy--burp-for-reverse-engineering-undocumented-apis]] by [[Chris Busse|Chris-Busse]]
+ * [[generator-openapi-repo: API portal on GitHub in less than 10 minutes|Roman-Hotsiy#redoc--generator-openapi-repo-api-portal-on-github-in-less-than-10-minutes]] (~45 minutes) by [[Roman Hotsiy|Roman-Hotsiy]]
  * [add your StackDay presentation here]
+ * [[Hypermedia Client Demo|Hypermedia-Client]] (30 minutes) by [[Mike Amundsen|Mike-Amundsen]]. 
 
 We're working to line up other StackDay presentations now. If you've got an idea for one, just add it to your [[People Page|People]] and place the link here.
