@@ -29,7 +29,7 @@
    * Mike Amundsen
    * Brian Sletten
  * 2:30 - 3:00 : **Break**
- * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]]
+ * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
    * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
    * [[Jonathan Wagner]] - Reinventing the Wheel... or not.
