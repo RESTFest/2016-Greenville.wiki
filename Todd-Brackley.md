@@ -7,7 +7,7 @@ This is Todd's first RESTFest and coming all the way over from New Zealand Aotea
  * http://twitter.com/toddbNZ
  * http://linkedin.com/in/toddbrackley
 
- * **Links:** [[Setting up the Humble Browser for a Hypermedia API:https://hypr.nz/2016/09/16/setting-up-the-browser-for-a-hypermedia-api.html]]
+ * **Links:** [[Setting up the Humble Browser for a Hypermedia API|https://hypr.nz/2016/09/16/setting-up-the-browser-for-a-hypermedia-api.html]]
 
 ### Proposed Talks
 
