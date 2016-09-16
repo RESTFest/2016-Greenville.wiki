@@ -12,7 +12,7 @@ I live in Silicon Valley with my wife and two daughters.
 
 ### Proposed Talks
 
-#### Representational State of REST
+#### Representational State of REST (30')
  * **Type**: [[Feature Talk|Featured-Talk]]
  * **Level**: All
  * **Description**: 15 years after the publication of REST dissertation, why are we still passionate about it, what’s new, what are the challenges and what’s next for REST. What better place than REST Fest to reflect as a community of practitioners and leaders the state of REST.
@@ -27,7 +27,7 @@ I live in Silicon Valley with my wife and two daughters.
  * **Slides**: _TBA_ 
 
 ### Restlet Framework NG
- * **Type**: [[OSS hacking|HackDay]]
+ * **Type**: [[Stack-Day-Talk]]
  * **Level**: Intermediate
  * **Description** : 10 years have passed since the launch of Restlet Framework v1, the first RESTful API framework created, and thanks to our efforts and our open source community, we have gathered a lot of experience along the way. In parallel, the continuous innovation, competition and maturation in the web API space in general and in the Java space as well has created an opportunity to innovate again. The goal is to have a prototype of the v3 of the framework working, based on Netty and Reactive Streams, supporting HTTP/2 and async APIs in a RESTful way.
  * **Background**: Java, Netty, Reactive Streams, Restlet Framework knowledge
