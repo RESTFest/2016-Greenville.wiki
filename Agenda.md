@@ -44,12 +44,13 @@
    * (feature talk #2)
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
+   * (your name here -- about 8 talks)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]]
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
     * Rob Zazueta - Title TBD
- * 3:30 - 3:45 - **Break**
+   * (your name here -- about 8 talks) * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
  * 4:00 - 6:30 : **RESTFest Celebration Social** (TBD)
 
