@@ -30,7 +30,8 @@
    * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
-   * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
+   * [[Tim Dietrich|Tim-Dietrich]] - API Assistant
+* [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
    * [[Jonathan Wagner]] - Reinventing the Wheel... or not.
    * [[Luke Stokes|Luke-Stokes]] - Steemit: The Killer App For Blockchain Mass Adoption
    * [[Dave Goldberg]] - Whence Hypermedia? 
@@ -64,4 +65,3 @@
  * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
  * 4:00 - 6:30 : **RESTFest Celebration Social** (TBD)
-
