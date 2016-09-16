@@ -23,4 +23,4 @@ This is Todd's first RESTFest and coming all the way over from New Zealand Aotea
  * **Level:** All
  * **Description:** A hypermedia client walks a network of data - that we all know. I'm wondering if people are making the distinction between provisioning (synchronising a graph of resources) and in-place editing (update/create a single resource). I will demonstrate this distinction in a javascript client: provisioning via drag-n-drop where you drag out an entire network of data and drag it back to create or update; in-place edits are just as you expect as forms on a page. I will discuss how provisioning in this style has been important for a strangler-application-style refactoring we've been doing for a customer. 
  * **Background:** None
- * **Slides:** None
+ * **Slides:** [[Web browser as a test of API RESTy-ness level|https://hypr.nz/2016/09/16/web-browser-as-a-test-of-api-restyness-level.html]]
