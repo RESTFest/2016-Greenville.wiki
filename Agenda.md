@@ -36,7 +36,7 @@
    * (your name here - about 8 names)
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**
- * 7:00 - 8:30 : RESTFest Keynote ([["Dissecting the Web"|keynote]] w/ [[Erik Wilde|dret]])
+ * 7:00 - 8:30 : RESTFest Keynote ([["Deconstructing the Web"|keynote]] w/ [[Erik Wilde|dret]])
  * 8:30 - 10:00 : [[Board Game Night|Board-Games]]
 
 ### Saturday, TalkDay ([[5in5|Five-in-Five]] & [[Feature Talks|Featured-Talk]])
