@@ -52,7 +52,7 @@
    * (your name here -- about 10 talks)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]]
-   * Mike Amundsen
+   * [[Mike Amundsen|Mike-Amundsen]] - API Design Maturity Model (WADM) 
    * (feature talk #2)
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
