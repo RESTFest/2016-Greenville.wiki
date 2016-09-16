@@ -49,7 +49,7 @@
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:00 : [[Feature Talks|Featured-Talk]]
-   * Rob Zazueta - Title TBD
+   * Rob Zazueta - The Future of API Management
    * Leonard Richardson - The Magic Arrow
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
@@ -69,7 +69,7 @@
    * [[Ivan Goncharov|Ivan-Goncharov]] - [From API directory to SemanticWeb](https://github.com/RESTFest/2016-Greenville/wiki/Ivan-Goncharov#from-api-directory-to-semanticweb)
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-    * Rob Zazueta - Title TBD
+    * Rob Zazueta - Building APIs for profit - The 5 Monetization Models
    * [[Jerome Louvel|Jerome-Louvel]] - Representational State of REST
    * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
    * [[Matt Bishop|Matt-Bishop]] - BFFs are not your Friends
