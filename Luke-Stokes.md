@@ -41,7 +41,13 @@ I've been completely consumed lately by Steemit, a decentralized, uncensorable b
     </td>
   </tr>
   <tr>
-    <th valign="top">Slides</th>
-    <td valign="top">TBD</td>
+    <th valign="top">Links Mentioned</th>
+    <td valign="top">https://steemit.com/@lukestokes</td>
+    <td valign="top">http://steemtools.com/</td>
+    <td valign="top">https://github.com/Someguy123/steemdns</td>
+    <td valign="top">https://github.com/NateBrune/jedi</td>
+    <td valign="top">http://steemroll.io/api-explorer/</td>
+    <td valign="top">https://steemit.com/programming/@lukestokes/why-your-colleagues-still-don-t-understand-hypermedia-apis</td>
+    <td valign="top">https://steemit.com/github/@benslayton/how-steem-changes-the-game-for-open-source-software</td>
   </tr>
 </table>
