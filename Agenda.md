@@ -47,7 +47,7 @@
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:00 : [[Feature Talks|Featured-Talk]]
    * Rob Zazueta - Title TBD
-   * (feature talk #2)
+   * Leonard Richardson - The Magic Arrow
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
    * [[Scott Smith]] - Title TBD
