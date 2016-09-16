@@ -26,12 +26,11 @@
    * [[Peter Rodgers|pjr]] - Representation Choice (Your JSON APIs Suck)
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
-   * Mike Amundsen
    * [[Brian Sletten|Brian-Sletten]] - It's the Data Model, Friend
+   * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
-   * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
    * [[Jonathan Wagner]] - Reinventing the Wheel... or not.
    * [[Luke Stokes|Luke-Stokes]] - Steemit: The Killer App For Blockchain Mass Adoption
    * (your name here - about 8 names)
