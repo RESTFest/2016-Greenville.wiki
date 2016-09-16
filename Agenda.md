@@ -33,6 +33,7 @@
    * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
    * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
    * [[Jonathan Wagner]] - Reinventing the Wheel... or not.
+   * [[Luke Stokes|Luke-Stokes]] - Steemit: The Killer App For Blockchain Mass Adoption
    * (your name here - about 8 names)
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**
@@ -57,7 +58,6 @@
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
     * Rob Zazueta - Title TBD
    * [[Jerome Louvel|Jerome-Louvel]] - Representational State of REST
-   * [[Luke Stokes|Luke-Stokes]] - Steemit: The Killer App For Blockchain Mass Adoption
    * (your name here -- about 10 talks) 
  * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
