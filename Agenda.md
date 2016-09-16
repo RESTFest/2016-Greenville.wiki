@@ -26,11 +26,11 @@
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
    * Mike Amundsen
-   * [feature talk #2]
+   * (feature talk #2)
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]]
    * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
-   * [your name here] (about 6 names)
+   * (your name here - about 6 names)
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**
  * 7:00 - 8:30 : RESTFest Keynote ([["Dissecting the Web"|keynote]] w/ [[Erik Wilde|dret]])
@@ -40,7 +40,8 @@
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:00 : [[Feature Talks|Featured-Talk]]
-     * Rob Zazueta - Title TBD
+   * Rob Zazueta - Title TBD
+   * (feature talk #2)
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
  * 12:00 - 1:00 : **Lunch**
