@@ -36,7 +36,6 @@
    * [[Luke Stokes|Luke-Stokes]] - Steemit: The Killer App For Blockchain Mass Adoption
    * [[Dave Goldberg]] - Whence Hypermedia? 
    * [[Senad Ibraimoski]] - Genomic Datasets and API's - Lets think about it? 
-
    * (your name here - about 8 names)
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**
