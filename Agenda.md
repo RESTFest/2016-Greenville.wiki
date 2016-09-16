@@ -30,7 +30,7 @@
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]]
    * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
-   * (your name here - about 6 names)
+   * (your name here - about 8 names)
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**
  * 7:00 - 8:30 : RESTFest Keynote ([["Dissecting the Web"|keynote]] w/ [[Erik Wilde|dret]])
@@ -44,13 +44,15 @@
    * (feature talk #2)
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-   * (your name here -- about 8 talks)
+   * (your name here -- about 10 talks)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]]
+   * (feature talk #1)
+   * (feature talk #2)
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
     * Rob Zazueta - Title TBD
-   * (your name here -- about 8 talks) * 3:30 - 3:45 - **Break**
+   * (your name here -- about 10 talks) * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
  * 4:00 - 6:30 : **RESTFest Celebration Social** (TBD)
 
