@@ -4,6 +4,10 @@ I am the architect of [NetKernel](http://www.1060research.com/netkernel/) and th
 
 I started my research into ROC at Hewlett Packard Labs in the late 90's. When trying to build very large scale software solutions, I discovered that with traditional software I could afford to "build-one" but the long-tail cost of software dwarves the headline costs. Before REST was a thing I started thinking seriously about the Web as an abstraction for general software with the aim that the economics of the Web could be introduced to any software solution.
 
+### Presentation Download
+
+Slides for talk: [download](http://resources.1060research.com/docs/2016/9/RESTFest2016-PeterRodgers-ResourceRepresntations.pdf)
+
 ## Possible Topics for Talks
 
 ### Resource Oriented Microservices
