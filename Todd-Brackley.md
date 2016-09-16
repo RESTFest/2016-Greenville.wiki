@@ -15,6 +15,7 @@ This is Todd's first RESTFest and coming all the way over from New Zealand Aotea
  * **Description:** There is a current anti-pattern occurring in implementing hypermedia APIs. That “REST” clients must be coded into the browser—for example, as a plugin specific to the media type. It’s an optimisation (and optimisations are needed but not as the baseline). The anti-pattern is not the client per se but rather the server. The client needs to compensate for the server not being RESTful—so you put “more REST” into the client. Based on this insight, the generic, humble browser is therefore a perfect client to start measuring the REST level of the server that the API wants to support. So I thought that I'd list my top ten ways to measure how well your API is going. 
  * **Background:** A browser with addons: header negotiation and JSON viewing and clicking
  * **Slides:** _TBA_
+ * **Video:** [[The Humble Browser across an API|https://vimeo.com/182745514]]
 
 #### Provisioning vs in-place editing on a hypermedia client
  * **Type:** [[StackDay|StackDay]]
