@@ -55,7 +55,7 @@
    * [[Scott Smith]] - Title TBD
    * [[Arnaud Lauret]] - (Five in Five) [HTTP Status Trek](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#status-trek)
    * [[Randall Randall|randallsquared]] - 5in5 - Terminating your API Early and Often
-   * [[Erlend Hamnaberg|hamnis]] - 5in5 - Premature optimisation is still a bad idea
+   * [[Erlend Hamnaberg|hamnis]] - 5in5 - A bathtub dive into Media Types
    * [[Mark Wensell|Mark-Wensell]] - 5in5 - Effect of API disruption in the hosting industry
 * [[Tim Dietrich|Tim-Dietrich]] - 5in5 - Designing APIs That Meet the Needs of Citizen Developers
    * [[Irakli Nadareishvili|Irakli-Nadareishvili]] - 5in5 Cultural Elements of Microservices: Service Ownership
