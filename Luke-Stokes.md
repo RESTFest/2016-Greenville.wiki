@@ -42,12 +42,14 @@ I've been completely consumed lately by Steemit, a decentralized, uncensorable b
   </tr>
   <tr>
     <th valign="top">Links Mentioned</th>
-    <td valign="top">https://steemit.com/@lukestokes</td>
-    <td valign="top">http://steemtools.com/</td>
-    <td valign="top">https://github.com/Someguy123/steemdns</td>
-    <td valign="top">https://github.com/NateBrune/jedi</td>
-    <td valign="top">http://steemroll.io/api-explorer/</td>
-    <td valign="top">https://steemit.com/programming/@lukestokes/why-your-colleagues-still-don-t-understand-hypermedia-apis</td>
-    <td valign="top">https://steemit.com/github/@benslayton/how-steem-changes-the-game-for-open-source-software</td>
+    <td valign="top">
+    https://steemit.com/@lukestokes<br />
+    http://steemtools.com/<br />
+    https://github.com/Someguy123/steemdns<br />
+    https://github.com/NateBrune/jedi<br />
+    http://steemroll.io/api-explorer/<br />
+    https://steemit.com/programming/@lukestokes/why-your-colleagues-still-don-t-understand-hypermedia-apis<br />
+    https://steemit.com/github/@benslayton/how-steem-changes-the-game-for-open-source-software<br />
+    </td>
   </tr>
 </table>
