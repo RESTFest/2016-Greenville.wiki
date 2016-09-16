@@ -56,6 +56,7 @@
    * [[Randall Randall|randallsquared]] - Terminating your API Early and Often
    * [[Erlend Hamnaberg|hamnis]] - 5in5 TBD
    * [[Mark Wensell|Mark-Wensell]] - 5in5 - Effect of API disruption in the hosting industry
+* [[Tim Dietrich|Tim-Dietrich]] - 5in5 - Designing APIs That Meet the Needs of Citizen Developers
    * (your name here -- about 10 talks)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]]
