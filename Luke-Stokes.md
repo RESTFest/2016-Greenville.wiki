@@ -43,13 +43,13 @@ I've been completely consumed lately by Steemit, a decentralized, uncensorable b
   <tr>
     <th valign="top">Links Mentioned</th>
     <td valign="top">
-    https://steemit.com/@lukestokes<br />
-    http://steemtools.com/<br />
-    https://github.com/Someguy123/steemdns<br />
-    https://github.com/NateBrune/jedi<br />
-    http://steemroll.io/api-explorer/<br />
-    https://steemit.com/programming/@lukestokes/why-your-colleagues-still-don-t-understand-hypermedia-apis<br />
-    https://steemit.com/github/@benslayton/how-steem-changes-the-game-for-open-source-software<br />
+    <a href="https://steemit.com/@lukestokes">https://steemit.com/@lukestokes</a><br />
+    <a href="http://steemtools.com/">http://steemtools.com/</a><br />
+    <a href="https://github.com/Someguy123/steemdns">https://github.com/Someguy123/steemdns</a><br />
+    <a href="https://github.com/NateBrune/jedi">https://github.com/NateBrune/jedi</a><br />
+    <a href="http://steemroll.io/api-explorer/">http://steemroll.io/api-explorer/</a><br />
+    <a href="https://steemit.com/programming/@lukestokes/why-your-colleagues-still-don-t-understand-hypermedia-apis">https://steemit.com/programming/@lukestokes/why-your-colleagues-still-don-t-understand-hypermedia-apis</a><br />
+    <a href="https://steemit.com/github/@benslayton/how-steem-changes-the-game-for-open-source-software">https://steemit.com/github/@benslayton/how-steem-changes-the-game-for-open-source-software</a><br />
     </td>
   </tr>
 </table>
