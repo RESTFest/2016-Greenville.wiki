@@ -26,7 +26,8 @@
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
    * Mike Amundsen
-   * (feature talk #2)
+   * Brian Sletten
+   * Peter Rodgers
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]]
    * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
