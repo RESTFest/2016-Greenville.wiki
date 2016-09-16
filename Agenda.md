@@ -59,6 +59,7 @@
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
     * Rob Zazueta - Title TBD
    * [[Jerome Louvel|Jerome-Louvel]] - Representational State of REST
+   * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
    * (your name here -- about 10 talks) 
  * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
