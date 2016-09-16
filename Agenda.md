@@ -57,6 +57,7 @@
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
     * Rob Zazueta - Title TBD
    * [[Jerome Louvel|Jerome-Louvel]] - Representational State of REST
+   * [[Luke Stokes|Luke-Stokes]] - Steemit: The Killer App For Blockchain Mass Adoption
    * (your name here -- about 10 talks) 
  * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
