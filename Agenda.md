@@ -25,7 +25,7 @@
    * Roman Hotsiy
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
-   * [feature talk #1]
+   * Mike Amundsen
    * [feature talk #2]
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]]
