@@ -22,7 +22,7 @@
  * 10:30 - 10:45 : **Break**
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
    * [[Chris Busse|Chris-Busse]]
-   * Roman Hotsiy
+   * [[Roman Hotsiy|Roman-Hotsiy]]
    * [[Peter Rodgers|pjr]] - Representation Choice (Your JSON APIs Suck)
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
