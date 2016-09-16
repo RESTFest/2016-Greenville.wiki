@@ -60,7 +60,7 @@
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]]
    * [[Mike Amundsen|Mike-Amundsen]] - API Design Maturity Model (WADM) 
-   * [[Ivan Goncharov|Ivan-Goncharov]] - From API directory to SemanticWeb
+   * [[Ivan Goncharov|Ivan-Goncharov]] - [From API directory to SemanticWeb](https://github.com/RESTFest/2016-Greenville/wiki/Ivan-Goncharov#from-api-directory-to-semanticweb)
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
     * Rob Zazueta - Title TBD
