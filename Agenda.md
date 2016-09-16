@@ -37,6 +37,7 @@
    * [[Dave Goldberg]] - Whence Hypermedia? 
    * [[Eric Oestrich]] - Nagare gem, serialization
    * [[Paul Kuykendall|Paul-Kuykendall]] - Why Hydra?
+   * How do you Version your Web API? - A [[Panel Discussion|Panels]], [[Mike Amundsen|Mike-Amundsen]]
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
                  [[Dinner Suggestions|Dinner-Suggestions]]
