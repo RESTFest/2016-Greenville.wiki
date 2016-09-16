@@ -17,7 +17,7 @@
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:30 : [[StackDay Talks|Stack-Day-Talk]]
-   * Todd Brackley
+   * [[Todd Brackley|Tood-Brackley]]
    * Ivan Goncharov
  * 10:30 - 10:45 : **Break**
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
