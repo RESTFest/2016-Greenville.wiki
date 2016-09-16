@@ -12,8 +12,8 @@ I live in Silicon Valley with my wife and two daughters.
 
 ### Proposed Talks
 
-#### Representational State of REST (30')
- * **Type**: [[Feature Talk|Featured-Talk]]
+#### Representational State of REST
+ * **Type**: [[Five in Five|Five in Five]]
  * **Level**: All
  * **Description**: 15 years after the publication of REST dissertation, why are we still passionate about it, what’s new, what are the challenges and what’s next for REST. What better place than REST Fest to reflect as a community of practitioners and leaders the state of REST.
  * **Background**: REST
