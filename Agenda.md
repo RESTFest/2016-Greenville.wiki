@@ -75,6 +75,7 @@
    * [[Matt Bishop|Matt-Bishop]] - BFFs are not your Friends
    * [[Erik Azar|Erik-Azar]] - TBD
    * [[Aaron Hedges|dashron]] - When hypermedia saves the day
+   * [[Kirk Fort|Kirk-Fort]] - Emacs as REST client
    * (your name here -- about 10 talks) 
  * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
