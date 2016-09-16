@@ -25,7 +25,7 @@
    * [feature talk #2]
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]]
- * 3:00 - 3:05 : Ronnie Mitra - Beyond Microservices
+ * 3:00 - 3:05 : [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**
  * 7:00 - 8:30 : RESTFest Keynote ([["Dissecting the Web"|keynote]] w/ [[Erik Wilde|dret]])
