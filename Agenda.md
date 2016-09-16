@@ -29,7 +29,7 @@
    * [[Brian Sletten|Brian-Sletten]] - [It's the Data Model, Friend](http://bosatsu.net/talks/sletten-restfest-2016.pdf)
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
-   * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
+   * [[Jerome Louvel|Jerome-Louvel#restlet-framework-ng]] - Restlet Framework NG
    * [[Tim Dietrich|Tim-Dietrich]] - API Assistant
    * [[Ronnie Mitra|Ronnie-Mitra]] - Beyond Microservices
    * [[Jonathan Wagner]] - Reinventing the Wheel... or not.
