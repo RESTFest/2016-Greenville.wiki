@@ -13,9 +13,9 @@ This is Randall's first time at REST Fest.
 
 ### Proposed Talks
 
-#### _TBA_
+#### Terminating your API Early and Often
  * **Type:** [[5in5|Five-In-Five]]
- * **Level:** _TBA_
- * **Description:** _TBA_
- * **Background:** _TBA_
+ * **Level:** Basic
+ * **Description:** API clients expect your API to live forever; it's best to plan an end before you start.  I'll mention some tactics to help ease the development pain, both client- and server-side.
+ * **Background:** NA
  * **Slides:** _TBA_
