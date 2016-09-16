@@ -26,7 +26,7 @@
  * 12:30 - 1:30 : **Lunch**
  * 1:30 - 2:30 : [[Feature Talks|Featured-Talk]]
    * [[Peter Rodgers|pjr]] - Representation Choice (Your JSON APIs Suck)
-   * [[Brian Sletten|Brian-Sletten]] - [[It's the Data Model, Friend]|http://bosatsu.net/talks/sletten-restfest-2016.pdf]
+   * [[Brian Sletten|Brian-Sletten]] - [It's the Data Model, Friend](http://bosatsu.net/talks/sletten-restfest-2016.pdf)
  * 2:30 - 3:00 : **Break**
  * 3:00 - 4:30 : [[StackDay Talks|Stack-Day-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [[Jerome Louvel|Jerome-Louvel]] - Restlet Framework NG
