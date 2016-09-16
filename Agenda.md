@@ -21,7 +21,7 @@
    * [[Ivan Goncharov|Ivan-Goncharov]]
  * 10:30 - 10:45 : **Break**
  * 10:45 - 12:30 : [[StackDay Talks|Stack-Day-Talk]]
-   * Chris Busse
+   * [[Chris Busse|Chris-Busse]]
    * Roman Hotsiy
    * [[Peter Rodgers|pjr]] - Representation Choice (Your JSON APIs Suck)
  * 12:30 - 1:30 : **Lunch**
