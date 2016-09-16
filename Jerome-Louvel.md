@@ -17,7 +17,7 @@ I live in Silicon Valley with my wife and two daughters.
  * **Level**: Intermediate
  * **Description** : 10 years have passed since the launch of Restlet Framework v1, the first RESTful API framework created, and thanks to our efforts and our open source community, we have gathered a lot of experience along the way. In parallel, the continuous innovation, competition and maturation in the web API space in general and in the Java space as well has created an opportunity to innovate again. The goal is to have a prototype of the v3 of the framework working, based on Netty and Reactive Streams, supporting HTTP/2 and async APIs in a RESTful way.
  * **Background**: Java, Netty, Reactive Streams, Restlet Framework knowledge
- * **Slides**: _TBA_
+ * **Slides**: [Google Slides](https://docs.google.com/a/restlet.com/presentation/d/1YdeNfGmEmOwuWwKGJhOsOybMrufWcR_GMZns7qCth60/edit?usp=sharing)
 
 #### Representational State of REST
  * **Type**: [[Five in Five|Five in Five]]
