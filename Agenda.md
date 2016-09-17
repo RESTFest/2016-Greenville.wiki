@@ -83,8 +83,6 @@
    * [[Pamela Wood Browne]] - 5in5 - SC Codes Pilot
    * [[Rob Zazueta|RobZ]] - [[Dude, Where's My Industry?|api-management]]
    * [[Benjamin Young|bigbluehat]] - ([[5in5|Five-in-Five]]) Annotated Web Annotation Commentary
-   * [[Mike Amundsen|Mike-Amundsen]] - ([[5in5|Five-in-Five]]) The Vision of Kay and Fielding 
    * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
-   * [[Mike Amundsen|Mike-Amundsen]] - [[How do you Version your Web API?|https://github.com/RESTFest/2016-Greenville/wiki/Mike-Amundsen#how-do-you-version-your-api]] ([[Panel Discussion|Panels]]) 
 
  * 6:00 - 9:00: **REST Fest After Party** - [Pour Taproom](https://www.google.com/maps/place/Pour+Taproom:+Greenville/@35.21198,-83.0594361,9z/data=!4m8!1m2!2m1!1spour+taproom!3m4!1s0x885831ccd3540e3b:0xad474a1dae648176!8m2!3d34.8455684!4d-82.4026053)
