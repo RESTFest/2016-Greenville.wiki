@@ -69,7 +69,6 @@
    * [[Ivan Goncharov|Ivan-Goncharov]] - [From API directory to SemanticWeb](https://github.com/RESTFest/2016-Greenville/wiki/Ivan-Goncharov#from-api-directory-to-semanticweb)
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-   * [[Rob Zazueta|RobZ]] - [[Dude, Where's My Industry?|api-management]]
    * [[Matt Bishop|Matt-Bishop]] - BFFs are not your Friends
    * [[Erik Azar|Erik-Azar]] - 5in5 - Patterns for securing Microservice Architectures
    * [[David Gardner|David Gardner ]] - Comics.org REST API
@@ -81,6 +80,7 @@
    * [[Pamela Wood Browne]] - 5in5 - SC Codes Pilot
    * [[Javis Sullivan]] - 5in5 - [Async vs. Sync request servers (Python)](https://docs.google.com/presentation/d/17xBsBMjhD2yof_fAuzGbokAYLsXVbj2OvabcDSZtgKA/edit#slide=id.p)
    * (your name here -- about 10 talks)   
+   * [[Rob Zazueta|RobZ]] - [[Dude, Where's My Industry?|api-management]]
    * [[Benjamin Young|bigbluehat]] - ([[5in5|Five-in-Five]]) Annotated Web Annotation Commentary
    * [[Mike Amundsen|Mike-Amundsen]] - ([[5in5|Five-in-Five]]) The Vision of Kay and Fielding 
    * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
