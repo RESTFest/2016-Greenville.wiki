@@ -29,8 +29,8 @@ Mike Amundsen is Director of API Architecture for CA Technologies, and part of C
  * **Type**: [[5in5|Five-in-Five]]
  * **Level**: All
  * **Description** : While doing some background research on distributed software, I rediscovered some of the history of two major themes that affect many developers today: the Object-Oriented programming style (OOP) and Representational State Transfer architectural style (REST). Even though the two concepts seem to focus on very different aspects of designing and implementing systems (local coding vs. distributed coordination), I was pleasantly surprised to find that the two people responsible for these important paradigms —  Alan Kay for OOP and Roy Fielding for REST — both say that long-term viability is a key goal of their work. They even use some of the same language to describe and clarify implementation details of their ideas. I thought it would be interesting to explore the history of the two ideas and note the similarities. I also think it is important for software developers and architects to acknowledge the common message-passing features of OOP and REST and consider ways to make it easier to employ these ideas in product applications today. 
-  * **Background** : http://www.devx.com/enterprise/the-vision-of-kay-and-fielding-growable-systems-that-last-for-decades.html#sthash.ZYwGRBDn.dpuf
-  * **Slides** : _NA_
+  * **Background** : [[DevX Article|http://www.devx.com/enterprise/the-vision-of-kay-and-fielding-growable-systems-that-last-for-decades.html#sthash.ZYwGRBDn.dpuf]]
+  * **Slides** : [[Here|https://docs.google.com/presentation/d/1s5XDG5Xw3AhHiWZgULuz6AOeuUesKqha-lI2Iu6KNzs/edit#slide=id.g172274430b_0_98]]
  
 #### How Do You Version Your API? 
  * **Type**: [[Panel Discussion|Panels]]
