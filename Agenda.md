@@ -79,6 +79,7 @@
    * [[Anthony Lassiter|Anthony-Lassiter]] - Programmer to Proprietor, My Journey
    * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Title TBD 
    * [[Miguel Quintero]] - 5in5 Developer @HPE, APIs and Bots!
+   * [[Pamela Wood Browne]] - 5in5 - SC Codes Pilot
    * (your name here -- about 10 talks)   
    * [[Mike Amundsen|Mike-Amundsen]] - ([[5in5|Five-in-Five]]) The Vision of Kay and Fielding 
    * How do you Version your Web API? - A [[Panel Discussion|Panels]], [[Mike Amundsen|Mike-Amundsen]]
