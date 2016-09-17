@@ -64,7 +64,7 @@
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [[Tomasz Pluskiewicz|tpluscode]] - 5in5 - RESTalk - beyond conversation patterns
    * [[Erik Wilde|dret]] - 0in5 - [Registries: Decouple APIs and Evolving Protocol Slots](https://tools.ietf.org/html/draft-wilde-registries)
-   * [[Mike Amundsen|Mike-Amundsen]] - [API Design Maturity Model (WADM)](https://github.com/RESTFest/2016-Greenville/wiki/Mike-Amundsen#web-api-design-maturity-model-wadm) OR [Learning Client Hypermedia from the Ground Up](https://github.com/RESTFest/2016-Greenville/wiki/Mike-Amundsen#learning-client-hypermedia-from-the-ground-up) 
+   * [[Mike Amundsen|Mike-Amundsen]] - [Learning Client Hypermedia from the Ground Up](https://github.com/RESTFest/2016-Greenville/wiki/Mike-Amundsen#learning-client-hypermedia-from-the-ground-up) 
    * [[Ivan Goncharov|Ivan-Goncharov]] - [From API directory to SemanticWeb](https://github.com/RESTFest/2016-Greenville/wiki/Ivan-Goncharov#from-api-directory-to-semanticweb)
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
