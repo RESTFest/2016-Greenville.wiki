@@ -58,7 +58,7 @@
    * [[Erlend Hamnaberg|hamnis]] - 5in5 - A bathtub dive into Media Types
    * [[Mark Wensell|Mark-Wensell]] - 5in5 - Effect of API disruption in the hosting industry
 * [[Tim Dietrich|Tim-Dietrich]] - 5in5 - Designing APIs That Meet the Needs of Citizen Developers
-   * [[Irakli Nadareishvili|Irakli-Nadareishvili]] - 5in5 [Cultural Elements of Microservices: Service Ownership](http://media.froyo.io/0d080m2B031h)
+   * [[Irakli Nadareishvili|Irakli-Nadareishvili]] - 5in5 [Cultural Elements of Microservices: Service Ownership](http://bit.ly/ms-ownership)
    * [[Todd Brackley|https://github.com/RESTFest/2016-Greenville/wiki/Todd-Brackley#the-humble-browser-challenge-to-the-server-my-top-ten-tests]] - 5in5 The Humble Browser Challenge (to the server): my top ten tests
    * (your name here -- about 10 talks)
  * 12:00 - 1:00 : **Lunch**
