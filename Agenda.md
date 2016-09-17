@@ -71,7 +71,7 @@
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
    * [[Rob Zazueta|RobZ]] - [[Dude, Where's My Industry?|api-management]]
    * [[Matt Bishop|Matt-Bishop]] - BFFs are not your Friends
-   * [[Erik Azar|Erik-Azar]] -5in5 - Patterns for securing Microservice Architectures
+   * [[Erik Azar|Erik-Azar]] - 5in5 - Patterns for securing Microservice Architectures
    * [[David Gardner|David Gardner ]] - Comics.org REST API
    * [[Aaron Hedges|dashron]] - When hypermedia saves the day
    * [[Kirk Fort|Kirk-Fort]] - [Emacs as REST client](https://docs.google.com/presentation/d/1Y-S3_SuoFJ5ITKLyjDvrBDqidKeyJmfcQDyQoxYFXbQ/edit?usp=sharing)
