@@ -77,6 +77,7 @@
    * [[David Gardner|David Gardner ]] - Comics.org REST API
    * [[Aaron Hedges|dashron]] - When hypermedia saves the day
    * [[Kirk Fort|Kirk-Fort]] - [Emacs as REST client](https://docs.google.com/presentation/d/1Y-S3_SuoFJ5ITKLyjDvrBDqidKeyJmfcQDyQoxYFXbQ/edit?usp=sharing)
+   * [[Anthony Lassiter|Anthony-Lassiter]] - Programmer to Proprietor, My Journey
    * (your name here -- about 10 talks) 
  * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
