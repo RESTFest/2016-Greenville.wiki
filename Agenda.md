@@ -48,7 +48,7 @@
 
  * 8:30 - 9:00 : Welcome, Breakfast
  * 9:00 - 10:00 : [[Feature Talks|Featured-Talk]]
-   * Rob Zazueta - Building APIs for profit: The 5 Monetization Models
+   * [[Rob Zazueta|RobZ]] - [[Building APIs for profit: The 5 Monetization Models|5-monetization-models]]
    * Leonard Richardson - The Magic Arrow
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
@@ -69,7 +69,7 @@
    * [[Ivan Goncharov|Ivan-Goncharov]] - [From API directory to SemanticWeb](https://github.com/RESTFest/2016-Greenville/wiki/Ivan-Goncharov#from-api-directory-to-semanticweb)
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-    * Rob Zazueta - Dude, Where's My Industry?
+    * [[Rob Zazueta|RobZ]] - [[Dude, Where's My Industry?|api-management]]
    * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
    * [[Matt Bishop|Matt-Bishop]] - BFFs are not your Friends
    * [[Erik Azar|Erik-Azar]] -5in5 - Patterns for securing Microservice Architectures
