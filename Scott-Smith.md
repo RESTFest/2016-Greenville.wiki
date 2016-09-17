@@ -12,9 +12,9 @@ This is Scott's first REST Fest.
 
 ### Proposed Talks
 
-#### _TBA_
+#### To Spec Or Not To Spec
  * **Type:** [[5in5|Five-In-Five]]
- * **Level:** _TBA_
- * **Description:** _TBA_
- * **Background:** _TBA_
+ * **Level:** Beginner/Intermediate
+ * **Description:** Media types may be too specific or too generic for your API. This talk will explore some things to consider when choosing a media type so that your API will be easier to adapt to changing requirements. Inspired by true events.
+ * **Background:** _N/A_
  * **Slides:** _TBA_
