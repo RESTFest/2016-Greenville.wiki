@@ -71,7 +71,7 @@
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
    * [[Javis Sullivan]] - 5in5 - [Async vs. Sync request servers (Python)] (https://docs.google.com/presentation/d/17xBsBMjhD2yof_fAuzGbokAYLsXVbj2OvabcDSZtgKA/edit#slide=id.p)
    * [[Matt Bishop|Matt-Bishop]] - [BFFs Are Not Your Friends](https://drive.google.com/file/d/0B0G2yJIeMiy6d1owanN1aFN0ZGs/view)
-   * [[Erik Azar|Erik-Azar]] - 5in5 - Patterns for securing Microservice Architectures
+   * [[Erik Azar|Erik-Azar]] - 5in5 - [Patterns for securing Microservice Architectures](https://docs.google.com/presentation/d/1UURgq_ekTexJbmY2v0SRra0X1iy1muCa8L7VlC-arXQ/edit?usp=sharing)
    * [[Aaron Hedges|dashron]] - When hypermedia saves the day
    * [[Kirk Fort|Kirk-Fort]] - [Emacs as REST client](https://docs.google.com/presentation/d/1Y-S3_SuoFJ5ITKLyjDvrBDqidKeyJmfcQDyQoxYFXbQ/edit?usp=sharing)
    * [[David Gardner|David Gardner ]] - Comics.org REST API
