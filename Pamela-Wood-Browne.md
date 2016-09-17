@@ -1,9 +1,17 @@
 ![Pamela](https://secure.gravatar.com/userimage/13152005/32d6baf772e4ef16bd1e5bf3de800f4b?size=100)
 
-[SC Codes](http://sccodes.org) Project Manager - innovative coding education pilot program. Women Who Code Greenville Director/Founder.
+[SC Codes](http://sccodes.org) Project Manager - innovative coding education pilot program. Women Who Code Greenville Director/Founder. Retired WordPress meetup organizer.
 
 I'm learning about APIs and sometimes I'm too busy being the organizer to focus on improving my own coding skills!
 
 http://twitter.com/fancybike
 
 https://www.linkedin.com/in/pamelawoodbrowne
+
+### Proposed Talks
+
+#### SC Codes - South Carolina's new coding education program
+ * **Type:** [[5in5|Five-In-Five]]
+ * **Level:** Beginner
+ * **Description:** SC Codes has just launched its pilot in Greenville. It's free for students (18 years+) and the pilot year is funded by a grand from the South Carolina Department of Commerce Office of Innovation and is a collaboration with the Greenville County Library System. We're using the [Free Code Camp](freecodecamp.com)'s open source curriculum. Student projects will be in collaboration with Code for Greenville and will focus on using APIs.
+ * **Website:** [sccodes.org](http://sccodes.org)
