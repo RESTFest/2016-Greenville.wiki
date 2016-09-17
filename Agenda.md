@@ -80,7 +80,7 @@
    * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Title TBD 
    * [[Miguel Quintero]] - Developer @HPE, APIs and Bots!
    * (your name here -- about 10 talks)   
-   * [[Mike Amundsen|Mike-Amundsen]] - ([[5in5|Five-inFive]]) The Vision of Kay and Fielding 
+   * [[Mike Amundsen|Mike-Amundsen]] - ([[5in5|Five-in-Five]]) The Vision of Kay and Fielding 
    * How do you Version your Web API? - A [[Panel Discussion|Panels]], [[Mike Amundsen|Mike-Amundsen]]
 
 
