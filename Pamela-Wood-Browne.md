@@ -2,7 +2,7 @@
 
 [SC Codes](http://sccodes.org) Project Manager - innovative coding education pilot program. [Women Who Code Greenville](https://www.womenwhocode.com/greenville) Director/Founder. Retired WordPress meetup organizer.
 
-I'm an APIs newbie and lately too busy organizing coding education opportunities to focus on improving my own coding skills!
+I'm a REST API newbie and lately too busy organizing coding education opportunities to focus on improving my own coding skills!
 
 http://twitter.com/fancybike
 
