@@ -16,4 +16,4 @@ Tomasz is a software developer at PGS Software. His experience most involves the
  * **Description**: RESTalk is a visual Domain-Specific Language used to model multi-request Client-Server interactions. It was conceived as a teaching tool for the [RESTful Conversation Patterns](http://restalk-patterns.org/) project, which aims to document common conversations. I'd like to propose using the RESTalk language also for modelling and designing APIs by creating additional tooling around the diagrams.
  * **Background**: http://restalk-patterns.org/, [WS-REST workshop entry](https://github.com/apiacademy/WSREST2016/wiki/Cesare-Pautasso)
  * **Slides**: [Original slides from RESTFest Edinburgh by Cesare Pautasso](http://pautasso.info/talks/2016/RESTFest/index.html#/title)
-* **More**: I've created a [placeholder repository](https://github.com/tpluscode/restalk-editor) for future work. Any thoughts appreciated.
+ * **More**: I've created a [placeholder repository](https://github.com/tpluscode/restalk-editor) for future work. Any thoughts welcome and appreciated.
