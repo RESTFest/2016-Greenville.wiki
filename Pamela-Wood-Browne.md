@@ -13,5 +13,5 @@ https://www.linkedin.com/in/pamelawoodbrowne
 #### SC Codes - South Carolina's new coding education program
  * **Type:** [[5in5|Five-In-Five]]
  * **Level:** Beginner
- * **Description:** SC Codes has just launched its pilot in Greenville. It's free for students (18 years+) and the pilot year is funded by a grant from the South Carolina Department of Commerce's Office of Innovation and is a collaboration with the Greenville County Library System. We're using the [Free Code Camp](freecodecamp.com)'s open source curriculum. Student projects will be in collaboration with Code for Greenville and will focus on using APIs.
+ * **Description:** SC Codes has just launched its pilot in Greenville. It's free for students (18 years+) and the pilot year is funded by a grant from the South Carolina Department of Commerce's Office of Innovation and is a collaboration with the Greenville County Library System. We're using [Free Code Camp](freecodecamp.com)'s open source curriculum. Student projects will be in collaboration with Code for Greenville and will focus on using APIs.
  * **Website:** [sccodes.org](http://sccodes.org)
