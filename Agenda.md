@@ -71,11 +71,11 @@
    * [[Javis Sullivan]] - 5in5 - [Async vs. Sync request servers (Python)] (https://docs.google.com/presentation/d/17xBsBMjhD2yof_fAuzGbokAYLsXVbj2OvabcDSZtgKA/edit#slide=id.p)
    * [[Matt Bishop|Matt-Bishop]] - [BFFs Are Not Your Friends](https://drive.google.com/file/d/0B0G2yJIeMiy6d1owanN1aFN0ZGs/view)
    * [[Erik Azar|Erik-Azar]] - 5in5 - [Patterns for securing Microservice Architectures](https://docs.google.com/presentation/d/1UURgq_ekTexJbmY2v0SRra0X1iy1muCa8L7VlC-arXQ/edit?usp=sharing)
+   * [[Aaron Hedges|dashron]] - When hypermedia saves the day
+   * [[David Gardner|David Gardner ]] - Comics.org REST API
 
  * 3:45 - 4:00 - **Break**
  * 4:00 - 5:00 : Final WrapUp
-   * [[Aaron Hedges|dashron]] - When hypermedia saves the day
-   * [[David Gardner|David Gardner ]] - Comics.org REST API
    * [[Kirk Fort|Kirk-Fort]] - [Emacs as REST client](https://docs.google.com/presentation/d/1Y-S3_SuoFJ5ITKLyjDvrBDqidKeyJmfcQDyQoxYFXbQ/edit?usp=sharing)
    * [[Anthony Lassiter|Anthony-Lassiter]] - Programmer to Proprietor, My Journey
    * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Your API is a Battlefield
