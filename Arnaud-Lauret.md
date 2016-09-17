@@ -3,7 +3,9 @@
 
 <img src="https://avatars2.githubusercontent.com/u/10104551?v=3&s=240">  
 Arnaud Lauret aka The API Handyman, also running the [API Stylebook](http://apistylebook.com). Strong supporter of the OpenAPI Specification and Documentation Continuous Delivery herald. Architect working on API design, documentation, software architecture, tools and governance at AXA Banque (french online bank subsidiary of the AXA insurance group). Always wearing cool T-Shirts at API conferences and meetups. 
-I really enjoyed my first REST Fest last year, so I'm back!
+I really enjoyed my first REST Fest last year, so I'm back!  
+
+PS: if you like my "respect my API guidelines" tshirt, you can find it here http://www.redbubble.com/fr/people/mister-lapin/works/22929148-respect-my-api-guidelines
 
 [API Handyman blog](http://apihandyman.io)  
 [API Stylebook](http://apistylebook.com)  
