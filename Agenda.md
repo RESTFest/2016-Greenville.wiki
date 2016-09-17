@@ -75,7 +75,7 @@
    * [[David Gardner|David Gardner ]] - Comics.org REST API
 
  * 3:45 - 4:00 - **Break**
- * 4:00 - 5:00 : Final WrapUp
+ * 4:00 - 5:00 : Final Talks and WrapUp
    * [[Kirk Fort|Kirk-Fort]] - [Emacs as REST client](https://docs.google.com/presentation/d/1Y-S3_SuoFJ5ITKLyjDvrBDqidKeyJmfcQDyQoxYFXbQ/edit?usp=sharing)
    * [[Anthony Lassiter|Anthony-Lassiter]] - Programmer to Proprietor, My Journey
    * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Your API is a Battlefield
