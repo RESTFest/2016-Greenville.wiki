@@ -14,5 +14,5 @@ https://www.linkedin.com/in/pamelawoodbrowne
  * **Type:** [[5in5|Five-In-Five]]
  * **Level:** Beginner
  * **Description:** [SC Codes](http://sccodes.org)
- has just launched its pilot in Greenville. It's free for students (18 years+) and the pilot year is funded by a grant from the South Carolina Department of Commerce's Office of Innovation and is a collaboration with the Greenville County Library System. We're using [Free Code Camp](http://freecodecamp.com)'s open source curriculum. Student projects will be in collaboration with [Code for Greenville](http://codeforgreenville.org/) and will focus on using APIs.
+ has just launched its pilot in Greenville. It's free for students (18 years+) and the pilot year is funded by a grant from the South Carolina Department of Commerce's Office of Innovation and is a collaboration with the Greenville County Library System. We're using [Free Code Camp](http://freecodecamp.com)'s open source curriculum. Student projects will be in collaboration with [Code for Greenville](http://codeforgreenville.org/) and will focus on APIs.
  * **Slides:** Coming soon!
