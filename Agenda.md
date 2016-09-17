@@ -62,6 +62,7 @@
    * [[Irakli Nadareishvili|Irakli-Nadareishvili]] - 5in5 Cultural Elements of Microservices: Service Ownership
    * [[Todd Brackley|https://github.com/RESTFest/2016-Greenville/wiki/Todd-Brackley#the-humble-browser-challenge-to-the-server-my-top-ten-tests]] - 5in5 The Humble Browser Challenge (to the server): my top ten tests
    * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Title TBD 
+   * [[Tomasz Pluskiewicz|tpluscode]] - 5in5 - RESTalk - beyond conversation patterns
    * (your name here -- about 10 talks)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]]
