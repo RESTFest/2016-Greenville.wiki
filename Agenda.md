@@ -37,7 +37,6 @@
    * [[Dave Goldberg]] - Whence Hypermedia? 
    * [[Eric Oestrich]] - Nagare gem, serialization
    * [[Paul Kuykendall|Paul-Kuykendall]] - Why Hydra?
-   * How do you Version your Web API? - A [[Panel Discussion|Panels]], [[Mike Amundsen|Mike-Amundsen]]
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
                  [[Dinner Suggestions|Dinner-Suggestions]]
@@ -78,7 +77,10 @@
    * [[Aaron Hedges|dashron]] - When hypermedia saves the day
    * [[Kirk Fort|Kirk-Fort]] - [Emacs as REST client](https://docs.google.com/presentation/d/1Y-S3_SuoFJ5ITKLyjDvrBDqidKeyJmfcQDyQoxYFXbQ/edit?usp=sharing)
    * [[Anthony Lassiter|Anthony-Lassiter]] - Programmer to Proprietor, My Journey
-   * (your name here -- about 10 talks) 
+   * (your name here -- about 10 talks)    
+   * How do you Version your Web API? - A [[Panel Discussion|Panels]], [[Mike Amundsen|Mike-Amundsen]]
+
+
  * 3:30 - 3:45 - **Break**
  * 3:45 - 4:00 : Final WrapUp
  * 4:00 - 6:30 : **RESTFest Celebration Social** (TBD)
