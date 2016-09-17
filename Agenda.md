@@ -71,7 +71,7 @@
     * Rob Zazueta - Dude, Where's My Industry?
    * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
    * [[Matt Bishop|Matt-Bishop]] - BFFs are not your Friends
-   * [[Erik Azar|Erik-Azar]] -5in5 - Patterns for securing Microservice Architectures - A look at OWASP - Application Security Verification Standard
+   * [[Erik Azar|Erik-Azar]] -5in5 - Patterns for securing Microservice Architectures
    * [[David Gardner|David Gardner ]] - Comics.org REST API
    * [[Aaron Hedges|dashron]] - When hypermedia saves the day
    * [[Kirk Fort|Kirk-Fort]] - [Emacs as REST client](https://docs.google.com/presentation/d/1Y-S3_SuoFJ5ITKLyjDvrBDqidKeyJmfcQDyQoxYFXbQ/edit?usp=sharing)
