@@ -60,17 +60,16 @@
 * [[Tim Dietrich|Tim-Dietrich]] - 5in5 - Designing APIs That Meet the Needs of Citizen Developers
    * [[Irakli Nadareishvili|Irakli-Nadareishvili]] - 5in5 [Cultural Elements of Microservices: Service Ownership](http://media.froyo.io/0d080m2B031h)
    * [[Todd Brackley|https://github.com/RESTFest/2016-Greenville/wiki/Todd-Brackley#the-humble-browser-challenge-to-the-server-my-top-ten-tests]] - 5in5 The Humble Browser Challenge (to the server): my top ten tests
-   * [[Tomasz Pluskiewicz|tpluscode]] - 5in5 - RESTalk - beyond conversation patterns
-   * [[Erik Wilde|dret]] - 0in5 - [Registries: Decouple APIs and Evolving Protocol Slots](https://tools.ietf.org/html/draft-wilde-registries)
    * (your name here -- about 10 talks)
  * 12:00 - 1:00 : **Lunch**
- * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]]
+ * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
+   * [[Tomasz Pluskiewicz|tpluscode]] - 5in5 - RESTalk - beyond conversation patterns
+   * [[Erik Wilde|dret]] - 0in5 - [Registries: Decouple APIs and Evolving Protocol Slots](https://tools.ietf.org/html/draft-wilde-registries)
    * [[Mike Amundsen|Mike-Amundsen]] - [API Design Maturity Model (WADM)](https://github.com/RESTFest/2016-Greenville/wiki/Mike-Amundsen#web-api-design-maturity-model-wadm) OR [Learning Client Hypermedia from the Ground Up](https://github.com/RESTFest/2016-Greenville/wiki/Mike-Amundsen#learning-client-hypermedia-from-the-ground-up) 
    * [[Ivan Goncharov|Ivan-Goncharov]] - [From API directory to SemanticWeb](https://github.com/RESTFest/2016-Greenville/wiki/Ivan-Goncharov#from-api-directory-to-semanticweb)
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-    * [[Rob Zazueta|RobZ]] - [[Dude, Where's My Industry?|api-management]]
-   * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
+   * [[Rob Zazueta|RobZ]] - [[Dude, Where's My Industry?|api-management]]
    * [[Matt Bishop|Matt-Bishop]] - BFFs are not your Friends
    * [[Erik Azar|Erik-Azar]] -5in5 - Patterns for securing Microservice Architectures
    * [[David Gardner|David Gardner ]] - Comics.org REST API
@@ -82,6 +81,7 @@
    * [[Pamela Wood Browne]] - 5in5 - SC Codes Pilot
    * (your name here -- about 10 talks)   
    * [[Mike Amundsen|Mike-Amundsen]] - ([[5in5|Five-in-Five]]) The Vision of Kay and Fielding 
+   * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
    * How do you Version your Web API? - A [[Panel Discussion|Panels]], [[Mike Amundsen|Mike-Amundsen]]
 
  * 3:30 - 3:45 - **Break**
