@@ -72,7 +72,6 @@
    * [[Javis Sullivan]] - 5in5 - [Async vs. Sync request servers (Python)] (https://docs.google.com/presentation/d/17xBsBMjhD2yof_fAuzGbokAYLsXVbj2OvabcDSZtgKA/edit#slide=id.p)
    * [[Matt Bishop|Matt-Bishop]] - [BFFs Are Not Your Friends](https://drive.google.com/file/d/0B0G2yJIeMiy6d1owanN1aFN0ZGs/view)
    * [[Erik Azar|Erik-Azar]] - 5in5 - [Patterns for securing Microservice Architectures](https://docs.google.com/presentation/d/1UURgq_ekTexJbmY2v0SRra0X1iy1muCa8L7VlC-arXQ/edit?usp=sharing)
-   * How do you Version your Web API? - A [[Panel Discussion|Panels]], [[Mike Amundsen|Mike-Amundsen]]
 
  * 3:45 - 4:00 - **Break**
  * 4:00 - 5:00 : Final WrapUp
@@ -88,4 +87,6 @@
    * [[Benjamin Young|bigbluehat]] - ([[5in5|Five-in-Five]]) Annotated Web Annotation Commentary
    * [[Mike Amundsen|Mike-Amundsen]] - ([[5in5|Five-in-Five]]) The Vision of Kay and Fielding 
    * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
+   * How do you Version your Web API? - A [[Panel Discussion|Panels]], [[Mike Amundsen|Mike-Amundsen]]
+
  * 6:00 - 9:00: **REST Fest After Party** - [Pour Taproom](https://www.google.com/maps/place/Pour+Taproom:+Greenville/@35.21198,-83.0594361,9z/data=!4m8!1m2!2m1!1spour+taproom!3m4!1s0x885831ccd3540e3b:0xad474a1dae648176!8m2!3d34.8455684!4d-82.4026053)
