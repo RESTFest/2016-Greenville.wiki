@@ -70,7 +70,6 @@
  * 2:00 - 2:15 : **Break**
  * 2:15 - 3:30 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
     * Rob Zazueta - Dude, Where's My Industry?
-   * [[Jerome Louvel|Jerome-Louvel]] - Representational State of REST
    * [[Arnaud Lauret]] - (Panel) [How to ensure consistency in API design](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#how-to-ensure-consistency-in-api-design)
    * [[Matt Bishop|Matt-Bishop]] - BFFs are not your Friends
    * [[Erik Azar|Erik-Azar]] - TBD
