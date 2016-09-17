@@ -53,7 +53,7 @@
    * Leonard Richardson - The Magic Arrow
  * 10:00 - 10:15 : **Break**
  * 10:15 - 12:00 : [[5in5 Talks|Five-in-Five]] and [[Panel Discussions|Panels]]
-   * [[Scott Smith]] - Title TBD
+   * [[Scott Smith]] - 5in5 - To Spec or Not to Spec
    * [[Arnaud Lauret]] - (Five in Five) [HTTP Status Trek](https://github.com/RESTFest/2016-Greenville/wiki/Arnaud-Lauret#status-trek)
    * [[Randall Randall|randallsquared]] - 5in5 - Terminating your API Early and Often
    * [[Erlend Hamnaberg|hamnis]] - 5in5 - A bathtub dive into Media Types
