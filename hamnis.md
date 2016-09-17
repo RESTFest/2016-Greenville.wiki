@@ -14,7 +14,7 @@ stack day:
 * diverse command line tools
 
 
-## Functional JSON in Java 8
+## [Functional JSON in Java 8](https://vimeo.com/181805763)
 
 ### Abstract
 
