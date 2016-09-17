@@ -79,6 +79,7 @@
    * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Your API is a Battlefield
    * [[Miguel Quintero]] - 5in5 Developer @HPE, APIs and Bots!
    * [[Pamela Wood Browne]] - 5in5 - SC Codes Pilot
+   * [[Javis Sullivan]] - 5in5 - [Async vs. Sync request servers (Python)](https://docs.google.com/presentation/d/17xBsBMjhD2yof_fAuzGbokAYLsXVbj2OvabcDSZtgKA/edit#slide=id.p)
    * (your name here -- about 10 talks)   
    * [[Benjamin Young|bigbluehat]] - ([[5in5|Five-in-Five]]) Annotated Web Annotation Commentary
    * [[Mike Amundsen|Mike-Amundsen]] - ([[5in5|Five-in-Five]]) The Vision of Kay and Fielding 
