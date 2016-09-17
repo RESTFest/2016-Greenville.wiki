@@ -17,4 +17,4 @@ This is Scott's first REST Fest.
  * **Level:** Beginner/Intermediate
  * **Description:** Media types may be too specific or too generic for your API. This talk will explore some things to consider when choosing a media type so that your API will be easier to adapt to changing requirements. Inspired by true events.
  * **Background:** _N/A_
- * **Slides:** _TBA_
+ * **Slides:** [[PDF|https://github.com/scottsmith130/talks/blob/master/restfest2016-to-spec-or-not-to-spec.pdf]]
