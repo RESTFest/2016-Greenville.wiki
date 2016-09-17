@@ -60,7 +60,6 @@
 * [[Tim Dietrich|Tim-Dietrich]] - 5in5 - Designing APIs That Meet the Needs of Citizen Developers
    * [[Irakli Nadareishvili|Irakli-Nadareishvili]] - 5in5 Cultural Elements of Microservices: Service Ownership
    * [[Todd Brackley|https://github.com/RESTFest/2016-Greenville/wiki/Todd-Brackley#the-humble-browser-challenge-to-the-server-my-top-ten-tests]] - 5in5 The Humble Browser Challenge (to the server): my top ten tests
-   * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Title TBD 
    * [[Tomasz Pluskiewicz|tpluscode]] - 5in5 - RESTalk - beyond conversation patterns
    * (your name here -- about 10 talks)
  * 12:00 - 1:00 : **Lunch**
@@ -77,6 +76,7 @@
    * [[Aaron Hedges|dashron]] - When hypermedia saves the day
    * [[Kirk Fort|Kirk-Fort]] - [Emacs as REST client](https://docs.google.com/presentation/d/1Y-S3_SuoFJ5ITKLyjDvrBDqidKeyJmfcQDyQoxYFXbQ/edit?usp=sharing)
    * [[Anthony Lassiter|Anthony-Lassiter]] - Programmer to Proprietor, My Journey
+   * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Title TBD 
    * (your name here -- about 10 talks)    
    * How do you Version your Web API? - A [[Panel Discussion|Panels]], [[Mike Amundsen|Mike-Amundsen]]
 
