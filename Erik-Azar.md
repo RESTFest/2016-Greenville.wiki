@@ -10,6 +10,6 @@ Today, the Availity Health Information Network® extends to more than 900,000 ac
 
 ## OWASP - ASVS
 - **Type**: 5 in 5  
-  **Title**: Patterns for securing Microservice Architectures
-  **Description**: A look at OWASP - ASVS (Application Security Verification Standard)
+  **Title**: Patterns for securing Microservice Architectures 
+  **Description**: A look at OWASP - ASVS (Application Security Verification Standard) 
   **Slides**: TBD
