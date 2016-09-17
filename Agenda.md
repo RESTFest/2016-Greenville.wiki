@@ -60,7 +60,6 @@
 * [[Tim Dietrich|Tim-Dietrich]] - 5in5 - Designing APIs That Meet the Needs of Citizen Developers
    * [[Irakli Nadareishvili|Irakli-Nadareishvili]] - 5in5 [Cultural Elements of Microservices: Service Ownership](http://bit.ly/ms-ownership)
    * [[Todd Brackley|https://github.com/RESTFest/2016-Greenville/wiki/Todd-Brackley#the-humble-browser-challenge-to-the-server-my-top-ten-tests]] - 5in5 The Humble Browser Challenge (to the server): my top ten tests
-   * (your name here -- about 10 talks)
  * 12:00 - 1:00 : **Lunch**
  * 1:00 - 2:00 : [[Feature Talks|Featured-Talk]] and [[5in5 Talks|Five-in-Five]]
    * [[Tomasz Pluskiewicz|tpluscode]] - 5in5 - RESTalk - beyond conversation patterns
@@ -82,7 +81,6 @@
    * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Your API is a Battlefield
    * [[Miguel Quintero]] - 5in5 Developer @HPE, APIs and Bots!
    * [[Pamela Wood Browne]] - 5in5 - SC Codes Pilot
-   * (your name here -- about 10 talks)   
    * [[Rob Zazueta|RobZ]] - [[Dude, Where's My Industry?|api-management]]
    * [[Benjamin Young|bigbluehat]] - ([[5in5|Five-in-Five]]) Annotated Web Annotation Commentary
    * [[Mike Amundsen|Mike-Amundsen]] - ([[5in5|Five-in-Five]]) The Vision of Kay and Fielding 
