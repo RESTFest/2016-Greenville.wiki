@@ -12,4 +12,4 @@ He is the author with [[Mike Amundsen|Mike-Amundsen]] of 2013's _RESTful Web API
  * **Level**: Intermediate
  * **Description**: What happens behind the scenes when you borrow a book from the library? How is the New York Public Library helping people across the country read ebooks for free? And what if a bad API... was good?
  * **Background**: ["The Enterprise Media Distribution Platform at the End of this Book"](https://www.crummy.com/writing/speaking/2015-RESTFest/) (2015 RESTfest talk)
- * **Slides**: _TBA_
+ * **Slides**: https://www.crummy.com/writing/speaking/2016-RESTFest/slides.odp
