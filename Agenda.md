@@ -76,7 +76,7 @@
    * [[Aaron Hedges|dashron]] - When hypermedia saves the day
    * [[Kirk Fort|Kirk-Fort]] - [Emacs as REST client](https://docs.google.com/presentation/d/1Y-S3_SuoFJ5ITKLyjDvrBDqidKeyJmfcQDyQoxYFXbQ/edit?usp=sharing)
    * [[Anthony Lassiter|Anthony-Lassiter]] - Programmer to Proprietor, My Journey
-   * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Title TBD 
+   * [[Shelby Switzer|Shelby-Switzer]] – 5in5 - Your API is a Battlefield
    * [[Miguel Quintero]] - 5in5 Developer @HPE, APIs and Bots!
    * [[Pamela Wood Browne]] - 5in5 - SC Codes Pilot
    * (your name here -- about 10 talks)   
