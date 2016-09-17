@@ -17,4 +17,4 @@ Twitter: [@ tdietrich](https://twitter.com/tdietrich)
  * **Level:** All
  * **Description:** There are some development tools and services - especially "low" and "no code" types - that provided very limited support for HTTP requests. For example, some provide support for sending HTTP GET and POST requests, but do not support PUT, PATCH, DELETE, etc. Some also do not support setting HTTP headers, JSON decoding, and so on. API Assistant is a simple app that provides this missing functionality and more.
  * **Background:** _NA_
- * **Slides:** _TBA_
+ * **Slides:** [REST-Fest-API-Assistant.pdf](http://timdietrich.me/restfest/REST-Fest-API-Assistant.pdf)
