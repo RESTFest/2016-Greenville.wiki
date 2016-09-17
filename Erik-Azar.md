@@ -6,3 +6,10 @@ Today, the Availity Health Information Network® extends to more than 900,000 ac
  * http://github.com/azare
  * http://linkedin.com/in/erikazar
 
+# Proposed Talk
+
+## Status Trek
+- **Type**: 5 in 5  
+  **Title**: Patterns for securing Microservice Architectures 
+  **Description**: A look at OWASP - ASVS (Application Security Verification Standard)
+  **Slides**: TBD
