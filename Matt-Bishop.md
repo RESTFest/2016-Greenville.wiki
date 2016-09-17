@@ -8,4 +8,4 @@ Lives in Vancouver, Canada
  * **Type:** [[5in5|Five-In-Five]]
  * **Level:** Beginner
  * **Description:** Microservice architectures have led to the concept of BFFs (Backends For Frontends) as a way to bind all those services to their consumers. BFFs may not be necessary with a proper hypermedia API.
- * **Slides:** (Will be posted later)
+ * **Slides:** [BFFs Are Not Your Friends](BFFs-are-not-your-friends.pdf)
