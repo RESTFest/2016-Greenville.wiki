@@ -16,4 +16,4 @@ http://www.linkedin.com/in/pkuyken
 We live in heady days with many options for representing Hypermedia APIs. What does Hydra provide that makes it unique?
 
 ### Slides
-[Why Hydra? Google Slides Presentation](https://goo.gl/4g1ya2)https://goo.gl/4g1ya2]
+[Why Hydra?](https://goo.gl/4g1ya2)
