@@ -24,4 +24,4 @@ with academia-developed standards like RDF, OWL, etc. But today more and more co
 As the first step, I working on [APIs.guru](https://APIs.guru) directory of [OpenAPI](https://openapis.org/) spec and I want to
 share my vision how we can use it to build [The Next Web](https://www.ted.com/talks/tim_berners_lee_on_the_next_web?language=en).
  * **Background**: _NA_
- * **Slides**: _TBA_
+ * **Slides**: [Slides](https://docs.google.com/presentation/d/12F5KwBAgLNZVcF4PCKIWzpJcPwrkFxZGh3NcZVHpK6s/edit?usp=sharing)
