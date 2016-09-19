@@ -36,7 +36,7 @@
    * [[Luke Stokes|Luke-Stokes]] - Steemit: The Killer App For Blockchain Mass Adoption
    * [[Dave Goldberg]] - Whence Hypermedia? 
    * [[Eric Oestrich]] - Nagare gem, serialization
-   * [[Paul Kuykendall|Paul-Kuykendall]] - Why Hydra?
+   * [[Paul Kuykendall|Paul-Kuykendall]] - [Why Hydra?](https://github.com/RESTFest/2016-Greenville/wiki/Paul-Kuykendall#why-hydra?)
  * 4:30 - 5:00 - Daily WrapUp
  * 5:00 - 7:00 : **Open time**  
                  [[Dinner Suggestions|Dinner-Suggestions]]
