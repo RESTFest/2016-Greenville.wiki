@@ -19,5 +19,4 @@ We live in heady days with many options for representing Hypermedia APIs. What d
 [Why Hydra?](https://goo.gl/4g1ya2)
 
 #### Presentation copyright/license
-My 5in5 presentation is made available under a the Attribution-ShareAlike 4.0 International license.
-[Attribution-ShareAlike 4.0 International](http://creativecommons.org/licenses/by-sa/4.0/)
+My 5in5 presentation is made available under the Creative Commons [Attribution-ShareAlike 4.0 International](http://creativecommons.org/licenses/by-sa/4.0/) license.
