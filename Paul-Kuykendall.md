@@ -11,7 +11,7 @@ http://www.linkedin.com/in/pkuyken
 
 #Proposed Talks
 
-###5in5 - Why Hydra?
+### Why Hydra?
 
 We live in heady days with many options for representing Hypermedia APIs. What does Hydra provide that makes it unique?
 
