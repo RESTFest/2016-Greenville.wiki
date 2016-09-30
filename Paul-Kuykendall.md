@@ -1,6 +1,6 @@
 #Who is this person?
 
-Paul Kuykendall is a Senior Software Developer and Integrator at USAA.  He is passionate about family, technology and wargaming.  He is slightly irreverant, but always driven to learn new things.  Paul enjoys merging "pure" semantic web concepts with functional interfaces, bridging the gap between the research and operational realms.
+Paul Kuykendall is a Senior Software Developer who is passionate about family, technology and wargaming.  He is driven to learn new ways to make things work and to find the best tools at the time to get the job done.  Paul enjoys merging "pure" semantic web concepts with functional interfaces, bridging the gap between the research and operational realms.
 
 https://github.com/pkuyken
 
